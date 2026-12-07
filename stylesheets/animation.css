@@ -184,26 +184,136 @@
   animation: time-colon-blink 2s steps(1, end) infinite;
 }
 
-/* Subtle hover glitch for the drinks-section headline, matching the first screen. */
+/* Subtle, immediately visible hover glitch for the drinks-section headline. */
 .drinks-section h2.glitch-heading {
   position: relative;
   isolation: isolate;
 }
 
+.drinks-section h2.glitch-heading::before,
 .drinks-section h2.glitch-heading::after {
   position: absolute;
   inset: 0;
+  z-index: 1;
   content: attr(data-text);
-  color: #00eaff;
-  opacity: 0;
-  text-shadow: 2px 0 #ff1018;
+  height: 100%;
   pointer-events: none;
+  opacity: 0;
+  white-space: nowrap;
+  line-height: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+  text-align: inherit;
 }
 
-.drinks-section h2.glitch-heading:hover {
-  animation: glitch-jump 3.1s steps(1, end) infinite;
+.drinks-section h2.glitch-heading::before {
+  color: #ff1018;
+  text-shadow: 1px 0 #00eaff;
 }
 
-.drinks-section h2.glitch-heading:hover::after {
-  animation: glitch-flash 3.1s steps(1, end) infinite;
+.drinks-section h2.glitch-heading::after {
+  color: #00eaff;
+  text-shadow: -1px 0 #ff1018;
+}
+
+.drinks-section h2.glitch-heading:hover,
+.drinks-section h2.glitch-heading:focus-visible {
+  animation: drinks-heading-jitter 2.2s steps(1, end) infinite;
+}
+
+.drinks-section h2.glitch-heading:hover::before,
+.drinks-section h2.glitch-heading:focus-visible::before {
+  animation: drinks-heading-red-slice 2.2s steps(1, end) infinite;
+}
+
+.drinks-section h2.glitch-heading:hover::after,
+.drinks-section h2.glitch-heading:focus-visible::after {
+  animation: drinks-heading-cyan-slice 2.2s steps(1, end) infinite;
+}
+
+@keyframes drinks-heading-jitter {
+  0%, 5%, 10%, 64%, 72%, 100% {
+    transform: translateX(0) skewX(0);
+  }
+  1.5% {
+    transform: translateX(-1px) skewX(-0.7deg);
+  }
+  3% {
+    transform: translateX(1px) skewX(0.7deg);
+  }
+  66% {
+    transform: translateX(-1px) skewX(-0.5deg);
+  }
+  69% {
+    transform: translateX(1px) skewX(0.5deg);
+  }
+}
+
+@keyframes drinks-heading-red-slice {
+  0%, 7% {
+    opacity: 0.55;
+    clip-path: inset(12% 0 72% 0);
+    transform: translateX(-1px);
+  }
+  8%, 64%, 100% {
+    opacity: 0;
+    clip-path: inset(0 0 100% 0);
+    transform: translateX(0);
+  }
+  66%, 71% {
+    opacity: 0.42;
+    clip-path: inset(58% 0 22% 0);
+    transform: translateX(1px);
+  }
+  73% {
+    opacity: 0;
+    clip-path: inset(0 0 100% 0);
+    transform: translateX(0);
+  }
+}
+
+@keyframes drinks-heading-cyan-slice {
+  0%, 7% {
+    opacity: 0.52;
+    clip-path: inset(69% 0 12% 0);
+    transform: translateX(1px);
+  }
+  8%, 64%, 100% {
+    opacity: 0;
+    clip-path: inset(100% 0 0 0);
+    transform: translateX(0);
+  }
+  66%, 71% {
+    opacity: 0.4;
+    clip-path: inset(16% 0 66% 0);
+    transform: translateX(-1px);
+  }
+  73% {
+    opacity: 0;
+    clip-path: inset(100% 0 0 0);
+    transform: translateX(0);
+  }
+}
+
+/* Keep a visible, non-moving color split for reduced-motion settings. */
+@media (prefers-reduced-motion: reduce) {
+  .drinks-section h2.glitch-heading:hover,
+  .drinks-section h2.glitch-heading:focus-visible {
+    animation: none;
+    text-shadow: 1px 0 #ff1018, -1px 0 #00eaff;
+  }
+
+  .drinks-section h2.glitch-heading:hover::before,
+  .drinks-section h2.glitch-heading:focus-visible::before {
+    animation: none;
+    opacity: 0.35;
+    clip-path: inset(12% 0 72% 0);
+  }
+
+  .drinks-section h2.glitch-heading:hover::after,
+  .drinks-section h2.glitch-heading:focus-visible::after {
+    animation: none;
+    opacity: 0.35;
+    clip-path: inset(69% 0 12% 0);
+  }
 }
