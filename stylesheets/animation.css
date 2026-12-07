@@ -79,14 +79,21 @@
   60% { translate: 0 -7px; }
 }
 
-@keyframes bat-flap {
+/* The sheet is 912px wide: six exact frames, each 152px wide. */
+@keyframes bat-frames {
   from { background-position: 0 0; }
-  to { background-position: 100% 0; }
+  to { background-position: -912px 0; }
 }
 
 @keyframes bat-fly {
   from { left: -152px; }
   to { left: calc(100% + 152px); }
+}
+
+/* Two-second cycle: colon stays visible for 1s and hidden for 1s. */
+@keyframes time-colon-blink {
+  0%, 49.999% { opacity: 1; }
+  50%, 100% { opacity: 0; }
 }
 
 @keyframes potion-shake {
@@ -157,4 +164,22 @@
     25% { transform: translateX(-50%) rotate(-5deg) translateY(-0.63cqw); }
     55% { transform: translateX(-50%) rotate(5deg); }
   }
+}
+
+
+@supports (width: 1cqw) {
+  @keyframes bat-frames {
+    from { background-position: 0 0; }
+    to { background-position: -114.72cqw 0; }
+  }
+
+  @keyframes bat-fly {
+    from { left: -19.12cqw; }
+    to { left: calc(100% + 19.12cqw); }
+  }
+}
+
+.time-colon {
+  display: inline-block;
+  animation: time-colon-blink 2s steps(1, end) infinite;
 }
