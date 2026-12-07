@@ -1,0 +1,99 @@
+@keyframes ticker-scroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+@keyframes glitch-jump {
+  0%, 88%, 100% { transform: translate(0, 0) skewX(0); }
+  89% { transform: translate(-2px, 1px) skewX(-5deg); }
+  91% { transform: translate(3px, -1px) skewX(4deg); }
+  93% { transform: translate(-1px, 0) skewX(0); }
+  96% { transform: translate(1px, 1px) skewX(2deg); }
+}
+
+@keyframes glitch-flash {
+  0%, 86%, 100% { opacity: 0; clip-path: inset(0 0 100% 0); }
+  87% { opacity: 0.85; clip-path: inset(14% 0 65% 0); }
+  89% { opacity: 0.7; clip-path: inset(62% 0 18% 0); }
+  91% { opacity: 0; clip-path: inset(0 0 100% 0); }
+}
+
+.glitch-word {
+  animation: glitch-jump 3.7s steps(1, end) infinite;
+}
+
+.glitch-word::after {
+  position: absolute;
+  inset: 0;
+  content: attr(data-text);
+  color: #00eaff;
+  opacity: 0;
+  text-shadow: 2px 0 #ff1018;
+  animation: glitch-flash 3.7s steps(1, end) infinite;
+}
+
+.glitch-word:nth-of-type(3n)::after {
+  color: #ff1018;
+  text-shadow: -2px 0 #00f522;
+  animation-delay: -1.4s;
+}
+
+@keyframes sparkle-pop {
+  from { transform: scale(0.6) rotate(0deg); }
+  to { transform: scale(1.35) rotate(90deg); }
+}
+
+@keyframes pumpkin-hop {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-5px); }
+}
+
+@keyframes stars-flicker {
+  0%, 100% { opacity: 0.55; }
+  50% { opacity: 1; }
+}
+
+@keyframes mask-bounce {
+  0%, 100% { translate: 0 0; }
+  35% { translate: 0 -13px; }
+  60% { translate: 0 -7px; }
+}
+
+@keyframes bat-flap {
+  from { background-position: 0 0; }
+  to { background-position: 100% 0; }
+}
+
+@keyframes bat-fly {
+  from { left: -150px; }
+  to { left: calc(100% + 150px); }
+}
+
+@keyframes potion-shake {
+  0%, 100% { transform: translateX(0) rotate(0); }
+  25% { transform: translateX(-3px) rotate(-5deg); }
+  50% { transform: translateX(2px) rotate(4deg); }
+  75% { transform: translateX(-2px) rotate(-3deg); }
+}
+
+@keyframes pixel-drift {
+  from { transform: translateY(0) scale(0.75); opacity: 0.45; }
+  to { transform: translateY(-9px) scale(1.15); opacity: 1; }
+}
+
+@keyframes speech-flicker {
+  0%, 94%, 100% { opacity: 1; }
+  95% { opacity: 0.72; }
+  97% { opacity: 0.94; }
+}
+
+@keyframes goblin-idle {
+  0%, 100% { transform: translateX(-50%) translateY(0); }
+  50% { transform: translateX(-50%) translateY(-5px); }
+}
+
+@keyframes goblin-notice {
+  0%, 100% { transform: translateX(-50%) rotate(0); }
+  25% { transform: translateX(-50%) rotate(-5deg) translateY(-5px); }
+  55% { transform: translateX(-50%) rotate(5deg); }
+}
