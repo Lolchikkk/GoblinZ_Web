@@ -1,3 +1,5 @@
+/* The poster itself keeps the original 795px composition.
+   The outer width rule in layout.css adds a small responsive side gutter. */
 @media (max-width: 620px) {
   .hero {
     height: clamp(340px, 105vw, 410px);
