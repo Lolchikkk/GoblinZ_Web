@@ -461,7 +461,7 @@ img {
 
 .bat-divider {
   position: relative;
-  height: 72px;
+  height: 75px;
   overflow: hidden;
   background: #000;
   border-top: 7px solid #000;
@@ -697,7 +697,7 @@ img {
   background: #fff;
   color: #000;
   clip-path: polygon(0 100%, 0 20%, 18% 20%, 18% 0, 82% 0, 82% 20%, 100% 20%, 100% 100%);
-  font-family: Arial, sans-serif;
+  font-family: var(--pixel);
   font-size: 18px;
   font-weight: 900;
   transition: transform 220ms ease;
@@ -881,7 +881,7 @@ img {
   }
 
   .bat-divider {
-    height: 8.68cqw;
+    height: 8.98cqw;
     border-top-width: 0.88cqw;
     border-bottom-width: 0.75cqw;
   }
@@ -999,9 +999,9 @@ img {
   }
 
   .poster-footer {
-    height: 9.82cqw;
+    height: 4.91cqw;
     min-height: 0;
-    padding: 1.51cqw 1.13cqw 1.13cqw;
+    padding: 0.75cqw 1.13cqw 0.56cqw;
     gap: 1.51cqw;
     font-size: 1.89cqw;
   }
