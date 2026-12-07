@@ -117,3 +117,44 @@
   25% { transform: translateX(-50%) rotate(-5deg) translateY(-5px); }
   55% { transform: translateX(-50%) rotate(5deg); }
 }
+
+
+/* Scale the motion effects with the poster instead of leaving tiny pixel jumps. */
+@supports (width: 1cqw) {
+  @keyframes glitch-jump {
+    0%, 88%, 100% { transform: translate(0, 0) skewX(0); }
+    89% { transform: translate(-0.25cqw, 0.13cqw) skewX(-5deg); }
+    91% { transform: translate(0.38cqw, -0.13cqw) skewX(4deg); }
+    93% { transform: translate(-0.13cqw, 0) skewX(0); }
+    96% { transform: translate(0.13cqw, 0.13cqw) skewX(2deg); }
+  }
+
+  @keyframes mask-bounce {
+    0%, 100% { translate: 0 0; }
+    35% { translate: 0 -1.63cqw; }
+    60% { translate: 0 -0.88cqw; }
+  }
+
+  @keyframes potion-shake {
+    0%, 100% { transform: translateX(0) rotate(0); }
+    25% { transform: translateX(-0.38cqw) rotate(-5deg); }
+    50% { transform: translateX(0.25cqw) rotate(4deg); }
+    75% { transform: translateX(-0.25cqw) rotate(-3deg); }
+  }
+
+  @keyframes pixel-drift {
+    from { transform: translateY(0) scale(0.75); opacity: 0.45; }
+    to { transform: translateY(-1.13cqw) scale(1.15); opacity: 1; }
+  }
+
+  @keyframes goblin-idle {
+    0%, 100% { transform: translateX(-50%) translateY(0); }
+    50% { transform: translateX(-50%) translateY(-0.63cqw); }
+  }
+
+  @keyframes goblin-notice {
+    0%, 100% { transform: translateX(-50%) rotate(0); }
+    25% { transform: translateX(-50%) rotate(-5deg) translateY(-0.63cqw); }
+    55% { transform: translateX(-50%) rotate(5deg); }
+  }
+}
