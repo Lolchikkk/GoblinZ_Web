@@ -480,8 +480,8 @@ img {
   image-rendering: pixelated;
   transform: translateY(-50%);
   animation:
-    bat-flap 900ms steps(6, end) infinite,
-    bat-fly 12s linear infinite;
+    bat-frames 750ms steps(6, end) infinite,
+    bat-fly 10s linear infinite;
 }
 
 .drinks-section {
