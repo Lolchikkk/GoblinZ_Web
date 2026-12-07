@@ -189,6 +189,7 @@ img {
 .ticker {
   position: relative;
   z-index: 4;
+  margin-bottom: 24px;
   height: 59px;
   overflow: hidden;
   display: flex;
@@ -217,6 +218,7 @@ img {
 .event-section {
   display: grid;
   grid-template-columns: 1fr 1fr;
+  margin-bottom: 24px;
   min-height: 360px;
   background: #000;
   border-bottom: 8px solid #201b93;
