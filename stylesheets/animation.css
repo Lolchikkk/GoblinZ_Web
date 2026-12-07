@@ -184,95 +184,26 @@
   animation: time-colon-blink 2s steps(1, end) infinite;
 }
 
-/* Hover glitch for the drinks-section headline — CSS only. */
+/* Subtle hover glitch for the drinks-section headline, matching the first screen. */
 .drinks-section h2.glitch-heading {
   position: relative;
   isolation: isolate;
 }
 
-.drinks-section h2.glitch-heading::before,
 .drinks-section h2.glitch-heading::after {
   position: absolute;
   inset: 0;
-  z-index: 1;
-  width: 100%;
-  height: 100%;
   content: attr(data-text);
-  pointer-events: none;
+  color: #00eaff;
   opacity: 0;
-  will-change: transform, clip-path;
+  text-shadow: 2px 0 #ff1018;
+  pointer-events: none;
 }
 
-.drinks-section h2.glitch-heading::before {
-  color: #ff1018;
-  text-shadow: 2px 0 #00d9ff;
-}
-
-.drinks-section h2.glitch-heading::after {
-  color: #00d9ff;
-  text-shadow: -2px 0 #ff1018;
-}
-
-.drinks-section h2.glitch-heading:hover::before {
-  opacity: 0.9;
-  animation: drinks-glitch-red 360ms steps(2, end) infinite;
+.drinks-section h2.glitch-heading:hover {
+  animation: glitch-jump 3.1s steps(1, end) infinite;
 }
 
 .drinks-section h2.glitch-heading:hover::after {
-  opacity: 0.85;
-  animation: drinks-glitch-cyan 290ms steps(2, end) infinite;
-}
-
-@keyframes drinks-glitch-red {
-  0%, 100% {
-    clip-path: inset(0 0 100% 0);
-    transform: translateX(0) skewX(0);
-  }
-  12% {
-    clip-path: inset(7% 0 76% 0);
-    transform: translateX(-0.12em) skewX(-3deg);
-  }
-  28% {
-    clip-path: inset(38% 0 48% 0);
-    transform: translateX(0.16em) skewX(4deg);
-  }
-  47% {
-    clip-path: inset(69% 0 13% 0);
-    transform: translateX(-0.1em);
-  }
-  68% {
-    clip-path: inset(20% 0 63% 0);
-    transform: translateX(0.12em) skewX(-2deg);
-  }
-  86% {
-    clip-path: inset(54% 0 31% 0);
-    transform: translateX(-0.08em);
-  }
-}
-
-@keyframes drinks-glitch-cyan {
-  0%, 100% {
-    clip-path: inset(78% 0 0 0);
-    transform: translateX(0);
-  }
-  16% {
-    clip-path: inset(62% 0 18% 0);
-    transform: translateX(0.14em) skewX(3deg);
-  }
-  34% {
-    clip-path: inset(13% 0 72% 0);
-    transform: translateX(-0.18em) skewX(-4deg);
-  }
-  53% {
-    clip-path: inset(47% 0 38% 0);
-    transform: translateX(0.1em);
-  }
-  74% {
-    clip-path: inset(4% 0 81% 0);
-    transform: translateX(-0.12em) skewX(2deg);
-  }
-  91% {
-    clip-path: inset(72% 0 8% 0);
-    transform: translateX(0.08em);
-  }
+  animation: glitch-flash 3.1s steps(1, end) infinite;
 }
