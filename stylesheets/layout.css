@@ -733,3 +733,276 @@ img {
   line-height: 1.1;
   letter-spacing: 0.015em;
 }
+
+
+/* High-resolution poster scaling: the original reference is 795 × 2048,
+   while the Figma frame is 1920 × 4944. Every section scales from one width. */
+@supports (width: 1cqw) {
+  .poster-shell {
+    width: min(calc(100% - clamp(20px, 2.5vw, 48px)), 1920px);
+    min-height: 0;
+    margin-inline: auto;
+    container-type: inline-size;
+  }
+
+  .poster-shell::after {
+    background: repeating-linear-gradient(
+      to bottom,
+      transparent 0,
+      transparent 0.38cqw,
+      rgb(255 255 255 / 9%) 0.5cqw
+    );
+  }
+
+  .hero {
+    height: 56.1cqw;
+  }
+
+  .hero-word {
+    font-size: 4.28cqw;
+    text-shadow: 0.25cqw 0.25cqw 0 #000;
+  }
+
+  .gift-stage {
+    width: 25.8cqw;
+  }
+
+  .gift-stage:hover .gift-character,
+  .gift-stage:focus-visible .gift-character {
+    transform: translateY(-3.27cqw) scale(1);
+  }
+
+  .gift-stage:hover .gift-lid,
+  .gift-stage:focus-visible .gift-lid {
+    transform: translate(2.77cqw, -7.8cqw) rotate(18deg);
+  }
+
+  .gift-spark {
+    font-size: 3.02cqw;
+  }
+
+  .ticker {
+    height: 7.3cqw;
+    border-top-width: 0.38cqw;
+    border-bottom-width: 0.5cqw;
+  }
+
+  .ticker-track span {
+    font-size: 4.65cqw;
+  }
+
+  .event-section {
+    height: 46.29cqw;
+    min-height: 0;
+    border-bottom-width: 1cqw;
+  }
+
+  .event-art {
+    height: 100%;
+    min-height: 0;
+  }
+
+  .event-card {
+    height: 100%;
+    padding: 2.77cqw 2.26cqw 2.01cqw;
+    border-left-width: 0.63cqw;
+  }
+
+  .pumpkin {
+    width: 25.91cqw;
+  }
+
+  .pumpkin-caption {
+    bottom: 1.76cqw;
+    font-size: 1.51cqw;
+  }
+
+  .event-card .eyebrow {
+    margin-bottom: 0.88cqw;
+    font-size: 1.63cqw;
+  }
+
+  .event-card h1 {
+    margin-bottom: 2.14cqw;
+    font-size: 4.91cqw;
+  }
+
+  .meta-label {
+    margin-bottom: 0.38cqw;
+    font-size: 1.51cqw;
+  }
+
+  .event-meta strong {
+    font-size: 5.53cqw;
+  }
+
+  .event-dash {
+    height: 0.38cqw;
+    margin: 2.01cqw 0 1.51cqw;
+  }
+
+  .event-copy {
+    margin-bottom: 1.26cqw;
+    font-size: 1.51cqw;
+  }
+
+  .barcode {
+    height: 3.52cqw;
+    margin: 1.26cqw 0.5cqw 0.63cqw;
+  }
+
+  .ticket-number {
+    font-size: 1.13cqw;
+  }
+
+  .masks-section {
+    height: 43.65cqw;
+    min-height: 0;
+    padding: 2.26cqw 2.26cqw 2.77cqw;
+  }
+
+  .masks-section h2 {
+    margin-bottom: 3.02cqw;
+    font-size: 4.65cqw;
+  }
+
+  .masks-grid {
+    gap: 2.77cqw;
+  }
+
+  .mask-visual {
+    width: 21.38cqw;
+    height: 17.86cqw;
+    margin-bottom: 1cqw;
+  }
+
+  .mask-option p {
+    font-size: 2.26cqw;
+  }
+
+  .bat-divider {
+    height: 8.68cqw;
+    border-top-width: 0.88cqw;
+    border-bottom-width: 0.75cqw;
+  }
+
+  .bat-flight {
+    left: -19.12cqw;
+    width: 19.12cqw;
+    height: 15.09cqw;
+    background-size: 114.72cqw 15.09cqw;
+  }
+
+  .drinks-section {
+    height: 40.38cqw;
+    padding: 0 3.52cqw 3.52cqw;
+  }
+
+  .drinks-section h2 {
+    margin: 0 -3.52cqw 1.26cqw;
+    padding: 1.38cqw 1cqw 1.13cqw;
+    font-size: 4.91cqw;
+  }
+
+  .drinks-grid {
+    gap: 1.13cqw;
+  }
+
+  .drink-card {
+    min-height: 27.17cqw;
+    padding: 2.14cqw 1.13cqw 1.26cqw;
+    border-width: 0.38cqw;
+  }
+
+  .drink-card img {
+    width: 8.05cqw;
+    height: 8.3cqw;
+    margin-bottom: 1.38cqw;
+  }
+
+  .drink-card h3 {
+    min-height: 2.77cqw;
+    margin-bottom: 0.88cqw;
+    font-size: 1.89cqw;
+  }
+
+  .drink-card p {
+    font-size: 1.51cqw;
+  }
+
+  .ambient-strip {
+    height: 6.29cqw;
+  }
+
+  .ambient-strip span {
+    width: 1.26cqw;
+    height: 1.26cqw;
+  }
+
+  .game-footer {
+    height: 38.99cqw;
+  }
+
+  .hud {
+    top: 2.01cqw;
+    right: 2.26cqw;
+    left: 2.01cqw;
+  }
+
+  .health {
+    gap: 1cqw;
+  }
+
+  .health img:first-child {
+    width: 4.4cqw;
+    height: 3.77cqw;
+  }
+
+  .health .health-bar {
+    width: 11.32cqw;
+    height: 2.77cqw;
+  }
+
+  .level {
+    font-size: 2.01cqw;
+  }
+
+  .speech-box {
+    top: 2.89cqw;
+    min-height: 8.55cqw;
+    padding: 1.26cqw 1.76cqw;
+    border-width: 0.38cqw;
+    font-size: 2.39cqw;
+  }
+
+  .footer-goblin {
+    bottom: 3.4cqw;
+    width: 18.87cqw;
+  }
+
+  .tombstone {
+    bottom: 3.77cqw;
+    width: 7.8cqw;
+    height: 9.05cqw;
+    padding-top: 1.26cqw;
+    font-size: 2.26cqw;
+  }
+
+  .tombstone:hover {
+    transform: translateY(-1cqw) rotate(4deg);
+  }
+
+  .ground {
+    height: 3.77cqw;
+    border-top-width: 0.88cqw;
+    background-size: 3.02cqw 3.02cqw;
+  }
+
+  .poster-footer {
+    height: 9.94cqw;
+    min-height: 0;
+    padding: 1.51cqw 1.13cqw 1.13cqw;
+    gap: 1.51cqw;
+    font-size: 1.89cqw;
+  }
+}
