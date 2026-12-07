@@ -1006,3 +1006,36 @@ img {
     font-size: 1.89cqw;
   }
 }
+
+@supports (width: 1cqw) {
+  .event-meta {
+    gap: 0.88cqw;
+  }
+
+  .mask-option:hover .mask-visual,
+  .mask-option:focus-within .mask-visual {
+    transform: translateY(-1.26cqw) rotate(-2deg);
+  }
+
+  .mask-option:nth-child(2):hover .mask-visual {
+    transform: translateY(-1.26cqw) rotate(2deg);
+  }
+
+  .mask-option:nth-child(3):hover .mask-visual {
+    transform: translateY(-1.26cqw) rotate(-3deg);
+  }
+
+  .drink-card:hover,
+  .drink-card:focus-within {
+    box-shadow: 0 0 1.76cqw currentColor;
+  }
+
+  .pumpkin-caption {
+    transform: translateX(-50%) translateY(0.63cqw);
+  }
+
+  .pumpkin:hover + .pumpkin-caption,
+  .pumpkin:focus-visible + .pumpkin-caption {
+    transform: translateX(-50%) translateY(0);
+  }
+}
