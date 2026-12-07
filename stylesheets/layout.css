@@ -1039,3 +1039,21 @@ img {
     transform: translateX(-50%) translateY(0);
   }
 }
+
+@supports (width: 1cqw) {
+  .pixel-stars {
+    background-size:
+      1.26cqw 1.26cqw,
+      1.26cqw 1.26cqw,
+      1.38cqw 1.38cqw,
+      1.13cqw 1.13cqw,
+      1cqw 1cqw;
+  }
+
+  .game-footer {
+    background-size:
+      18.87cqw 12.58cqw,
+      22.64cqw 13.84cqw,
+      auto;
+  }
+}
