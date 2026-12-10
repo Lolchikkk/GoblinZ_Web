@@ -317,3 +317,9 @@
     clip-path: inset(69% 0 12% 0);
   }
 }
+
+/* Footer name blinks at one-second intervals, like the time separator. */
+.poster-footer span:last-child {
+  display: inline-block;
+  animation: time-colon-blink 2s steps(1, end) infinite;
+}
