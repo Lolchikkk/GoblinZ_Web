@@ -1,33 +1,141 @@
-/* The composition stays identical at every width.
-   Container-relative sizing lives in layout.css; no mobile stacking or reordering. */
+/* Tablet: keep the poster's side-by-side invitation and place drinks in two rows. */
+@media (min-width: 621px) and (max-width: 900px) {
+  .poster-shell { width: 100%; max-width: none; }
+  .hero { height: 56.4vw; }
+  .hero-word { font-size: 4.2vw; }
+  .gift-stage { width: 26vw; }
+
+  .ticker {
+    height: 6.8vw;
+    margin: 0;
+    border-top-width: 0.4vw;
+    border-bottom-width: 0.5vw;
+  }
+  .ticker-track span { font-size: 4.4vw; }
+
+  .event-section {
+    height: 43vw;
+    min-height: 0;
+    margin: 0;
+    grid-template-columns: 43.75% 56.25%;
+    border-bottom-width: 1vw;
+  }
+  .event-art { min-height: 0; height: 100%; }
+  .event-card { height: 100%; padding: 2.4vw 2.2vw 1.8vw; border-left-width: 0.6vw; }
+  .event-card .eyebrow, .meta-label { font-size: 1.8vw; }
+  .event-card h1 { margin-bottom: 2vw; font-size: 4.8vw; }
+  .event-meta strong { font-size: 5.2vw; }
+  .event-dash { margin: 1.8vw 0 1.5vw; }
+  .event-copy { margin-bottom: 1.2vw; font-size: 1.55vw; }
+  .barcode { height: 3.5vw; margin-top: 1.2vw; }
+  .ticket-number { font-size: 1.15vw; }
+  .pumpkin { width: 25vw; }
+
+  .masks-section {
+    height: 35.8vw;
+    min-height: 0;
+    padding: 2.3vw 2.5vw 2.5vw;
+  }
+  .masks-section h2 { margin-bottom: 2.6vw; font-size: 4.3vw; }
+  .masks-grid { gap: 2vw; }
+  .mask-visual { width: 18vw; height: 17vw; margin-bottom: 1vw; }
+  .mask-option p { font-size: 2.1vw; }
+
+  .bat-divider { height: 6vw; border-top-width: 0.8vw; border-bottom-width: 0.7vw; }
+  .drinks-section { height: 80vw; padding: 0 3.3vw 3vw; }
+  .drinks-section h2 { margin: 0 -3.3vw 1.5vw; padding: 1.2vw 1vw; font-size: 4.6vw; }
+  .drinks-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5vw; }
+  .drink-card { min-height: 29vw; padding: 2vw 1.6vw 1.4vw; border-width: 0.4vw; }
+  .drink-card img { width: 8vw; height: 8vw; margin-bottom: 1vw; }
+  .drink-card h3 { min-height: 2.5vw; margin-bottom: 0.6vw; font-size: 2.2vw; }
+  .drink-card p { font-size: 1.8vw; line-height: 1.22; }
+
+  .ambient-strip { height: 8.3vw; }
+  .ambient-strip span { width: 1.3vw; height: 1.3vw; }
+  .game-footer { height: 36vw; }
+  .hud { top: 2vw; right: 2vw; left: 2vw; }
+  .health img:first-child { width: 4.5vw; height: 3.8vw; }
+  .health .health-bar { width: 11vw; height: 2.7vw; }
+  .level { font-size: 2vw; }
+  .speech-box { top: 3vw; min-height: 8vw; padding: 1.2vw 1.7vw; border-width: 0.4vw; font-size: 2.3vw; }
+  .footer-goblin { bottom: 3vw; width: 19vw; }
+  .tombstone { bottom: 3.3vw; width: 7.8vw; height: 9vw; font-size: 2.2vw; }
+  .ground { height: 3.8vw; border-top-width: 0.8vw; background-size: 3vw 3vw; }
+  .poster-footer { height: 6vw; min-height: 0; padding: 1vw 1.5vw; font-size: 1.9vw; }
+}
+
+/* Phone: stack the ticket copy and drinks, while keeping the three masks together. */
 @media (max-width: 620px) {
-  .event-card .eyebrow,
-  .meta-label {
-    font-size: max(7px, 1.63cqw);
-  }
+  .poster-shell { width: 100%; max-width: none; }
 
-  .event-copy,
-  .drink-card p {
-    font-size: max(6px, 1.51cqw);
-  }
+  .hero { height: 103.2vw; }
+  .hero-word { font-size: 5.8vw; }
+  .gift-stage { top: 39%; width: 48vw; }
+  .gift-stage:hover .gift-character, .gift-stage:focus-visible .gift-character { transform: translateY(-7vw) scale(1); }
+  .gift-stage:hover .gift-lid, .gift-stage:focus-visible .gift-lid { transform: translate(5vw, -12vw) rotate(18deg); }
+  .gift-spark { font-size: 6vw; }
 
-  .mask-option p {
-    font-size: max(8px, 2.26cqw);
-  }
+  .ticker { height: 12.2vw; margin: 0; border-top-width: 0.8vw; border-bottom-width: 1vw; }
+  .ticker-track span { font-size: 7vw; }
 
-  .drink-card h3 {
-    font-size: max(6px, 1.89cqw);
+  .event-section {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: 65.7vw 87.9vw;
+    height: 155.6vw;
+    min-height: 0;
+    margin: 0;
+    border-bottom-width: 2vw;
   }
+  .event-art { min-height: 0; height: 100%; }
+  .web-corner { width: 38%; }
+  .pumpkin { width: 49vw; }
+  .pumpkin-caption { bottom: 2vw; font-size: 3vw; }
+  .event-card { height: 100%; padding: 4vw 4.3vw 3vw; border-left: 0; border-top: 1.4vw solid #000; }
+  .event-card .eyebrow, .meta-label { margin-bottom: 1vw; font-size: 3.1vw; }
+  .event-card h1 { margin-bottom: 3vw; font-size: 8vw; line-height: 1.05; }
+  .event-meta { gap: 2vw; }
+  .event-meta strong { font-size: 9vw; }
+  .event-dash { height: 0.8vw; margin: 3vw 0 2.7vw; }
+  .event-copy { margin-bottom: 2.4vw; font-size: 3.1vw; line-height: 1.3; }
+  .barcode { height: 6vw; margin: 2.5vw 0 1vw; }
+  .ticket-number { font-size: 2.3vw; }
 
-  .poster-footer {
-    font-size: max(8px, 1.89cqw);
-  }
+  .masks-section { height: 155.6vw; min-height: 0; padding: 5vw 4vw 4vw; }
+  .masks-section h2 { margin-bottom: 5vw; font-size: 6.5vw; }
+  .masks-grid { grid-template-columns: minmax(0, 1fr); gap: 1vw; }
+  .mask-option { display: flex; align-items: center; justify-content: center; gap: 4vw; }
+  .mask-visual { width: 35vw; height: 34vw; margin: 0; }
+  .mask-option p { font-size: 4vw; white-space: normal; }
+
+  .bat-divider { height: 12.2vw; border-top-width: 1.5vw; border-bottom-width: 1.2vw; }
+  .bat-flight { left: -24vw; width: 24vw; height: 19vw; background-size: 144vw 19vw; }
+
+  .drinks-section { height: 249vw; padding: 0 4.8vw 4vw; }
+  .drinks-section h2 { margin: 0 -4.8vw 4vw; padding: 3.2vw 2vw 2.8vw; font-size: 6.5vw; }
+  .drinks-grid { grid-template-columns: minmax(0, 1fr); gap: 4.2vw; }
+  .drink-card { min-height: 53vw; padding: 3.8vw 5vw; border-width: 1vw; }
+  .drink-card img { width: 13vw; height: 13vw; margin-bottom: 2vw; }
+  .drink-card h3 { min-height: 5.5vw; margin-bottom: 1.5vw; font-size: 4.6vw; }
+  .drink-card p { font-size: 3.8vw; line-height: 1.3; }
+
+  .ambient-strip { height: 8vw; }
+  .ambient-strip span { width: 2.3vw; height: 2.3vw; }
+  .game-footer { height: 100vw; }
+  .hud { top: 4vw; right: 4vw; left: 4vw; }
+  .health { gap: 2vw; }
+  .health img:first-child { width: 8vw; height: 7vw; }
+  .health .health-bar { width: 20vw; height: 5vw; }
+  .level { font-size: 4vw; }
+  .speech-box { top: 12vw; left: 10%; width: 80%; min-height: 20vw; padding: 3vw; border-width: 1vw; font-size: 4.2vw; }
+  .footer-goblin { bottom: 8vw; width: 42vw; }
+  .tombstone { right: 5%; bottom: 8vw; width: 14vw; height: 17vw; padding-top: 2vw; font-size: 4vw; }
+  .ground { height: 8vw; border-top-width: 1.5vw; background-size: 6vw 6vw; }
+  .poster-footer { height: 17vw; min-height: 0; padding: 3vw 3.5vw; gap: 3vw; font-size: 3.2vw; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  *,
-  *::before,
-  *::after {
+  *, *::before, *::after {
     scroll-behavior: auto !important;
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
