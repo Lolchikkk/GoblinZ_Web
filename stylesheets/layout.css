@@ -1,12 +1,12 @@
 :root {
   color-scheme: dark;
-  --black: #000000;
-  --red: #ff0000;
-  --green: #00ff1a;
-  --orange: #fa8e00;
-  --blue: #211999;
-  --cyan: #00e5ff;
-  --white: #FFFFFF;
+  --black: #050505;
+  --red: #ff1018;
+  --green: #00f522;
+  --orange: #ff9900;
+  --blue: #25219a;
+  --cyan: #00d9ff;
+  --white: #f7f7f7;
   --pixel: "Pixelify Sans", "Courier New", monospace;
 }
 
@@ -16,13 +16,13 @@
 
 html {
   scroll-behavior: smooth;
-  background: #000000;
+  background: #101010;
 }
 
 body {
   min-width: 320px;
   margin: 0;
-  background: #000000;
+  background: #101010;
   color: var(--white);
   font-family: var(--pixel);
   font-synthesis: none;
@@ -37,10 +37,9 @@ img {
 
 .poster-shell {
   position: relative;
-  width: 100%;
-  max-width: none;
-  min-height: 0;
-  margin: 0;
+  width: min(calc(100% - clamp(20px, 3vw, 40px)), 795px);
+  min-height: 100vh;
+  margin: 0 auto;
   overflow: hidden;
   background: var(--black);
   isolation: isolate;
@@ -64,7 +63,7 @@ img {
 
 .hero {
   position: relative;
-  height: 56.4vw;
+  height: 435px;
   overflow: hidden;
   background: #000;
 }
@@ -73,7 +72,7 @@ img {
   position: absolute;
   z-index: 2;
   display: block;
-  font-size: 4.28vw;
+  font-size: clamp(17px, 4.1vw, 34px);
   font-weight: 700;
   line-height: 1;
   white-space: nowrap;
@@ -84,7 +83,7 @@ img {
 .word-red { color: var(--red); }
 .word-green { color: var(--green); }
 .word-orange { color: var(--orange); }
-.word-blue { color: #211999; }
+.word-blue { color: #2420a4; }
 
 .word-1 { top: 9%; left: 7%; }
 .word-2 { top: 8%; left: 42%; }
@@ -104,7 +103,7 @@ img {
   z-index: 3;
   top: 39%;
   left: 50%;
-  width: 25.8vw;
+  width: clamp(170px, 28vw, 205px);
   aspect-ratio: 1.4 / 1;
   margin: 0;
   transform: translateX(-50%);
@@ -172,7 +171,7 @@ img {
 .gift-spark {
   position: absolute;
   z-index: 4;
-  color: #FFFFFF;
+  color: #fff;
   opacity: 0;
   font-size: 24px;
   transition: opacity 160ms ease;
@@ -190,15 +189,15 @@ img {
 .ticker {
   position: relative;
   z-index: 4;
-  margin-bottom: 0;
-  height: 7.81vw;
+  margin-bottom: 12px;
+  height: 59px;
   overflow: hidden;
   display: flex;
   align-items: center;
-  background: #FF0000;
-  color: #000000;
-  border-top: 3px solid #FF0000;
-  border-bottom: 4px solid #FFFFFF;
+  background: #f00b13;
+  color: #050505;
+  border-top: 3px solid #ff3030;
+  border-bottom: 4px solid #fff;
 }
 
 .ticker-track {
@@ -219,17 +218,16 @@ img {
 .event-section {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  margin-bottom: 0;
-  height: 46.875vw;
-  min-height: 0;
+  margin-bottom: 12px;
+  min-height: 360px;
   background: #000;
-  border-bottom: 8px solid #211999;
+  border-bottom: 8px solid #201b93;
 }
 
 .event-art {
   position: relative;
   min-width: 0;
-  min-height: 0;
+  min-height: 360px;
   overflow: hidden;
   background: #000;
 }
@@ -282,7 +280,7 @@ img {
   position: absolute;
   bottom: 14px;
   left: 50%;
-  color: #FA8E00;
+  color: #ff9900;
   font-size: 12px;
   letter-spacing: 0.1em;
   opacity: 0;
@@ -301,9 +299,9 @@ img {
   min-width: 0;
   padding: 22px 18px 16px;
   overflow: hidden;
-  background: #00FF1A;
+  background: #00f51d;
   color: #000;
-  border-left: 5px solid #000000;
+  border-left: 5px solid #050505;
 }
 
 .eyebrow {
@@ -383,11 +381,10 @@ img {
 
 .masks-section {
   position: relative;
-  height: 40.3vw;
-  min-height: 0;
+  min-height: 310px;
   padding: 18px 18px 22px;
   overflow: hidden;
-  background: #211999;
+  background: #211c98;
   color: var(--cyan);
 }
 
@@ -409,8 +406,8 @@ img {
   background:
     linear-gradient(var(--cyan), var(--cyan)) 3% 6% / 10px 10px no-repeat,
     linear-gradient(var(--cyan), var(--cyan)) 97% 9% / 10px 10px no-repeat,
-    linear-gradient(#211999, #211999) 28% 80% / 11px 11px no-repeat,
-    linear-gradient(#211999, #211999) 70% 76% / 9px 9px no-repeat,
+    linear-gradient(#134bc2, #134bc2) 28% 80% / 11px 11px no-repeat,
+    linear-gradient(#134bc2, #134bc2) 70% 76% / 9px 9px no-repeat,
     linear-gradient(var(--cyan), var(--cyan)) 94% 84% / 8px 8px no-repeat;
   animation: stars-flicker 2.2s steps(2, end) infinite;
 }
@@ -466,11 +463,11 @@ img {
 
 .bat-divider {
   position: relative;
-  height: 8.96vw;
+  height: 75px;
   overflow: hidden;
   background: #000;
   border-top: 7px solid #000;
-  border-bottom: 6px solid #000000;
+  border-bottom: 6px solid #080808;
 }
 
 .bat-flight {
@@ -497,8 +494,8 @@ img {
 .drinks-section h2 {
   margin: 0 -28px 10px;
   padding: 11px 8px 9px;
-  background: #FA8E00;
-  color: #000000;
+  background: #ff9900;
+  color: #050505;
   text-align: center;
   font-size: clamp(26px, 4.5vw, 39px);
   font-weight: 700;
@@ -524,10 +521,10 @@ img {
     box-shadow 180ms ease;
 }
 
-.drink-green { color: #00FF1A; }
-.drink-red { color: #FF0000; }
-.drink-orange { color: #FA8E00; }
-.drink-cyan { color: #00E5FF; }
+.drink-green { color: #00f522; }
+.drink-red { color: #ff1018; }
+.drink-orange { color: #ff9900; }
+.drink-cyan { color: #00d9ff; }
 
 .drink-card img {
   width: 64px;
@@ -549,14 +546,14 @@ img {
 
 .drink-card p {
   margin: 0;
-  color: #FFFFFF;
+  color: #f2f2f2;
   font-size: clamp(10px, 1.5vw, 12px);
   line-height: 1.2;
 }
 
 .drink-card:hover,
 .drink-card:focus-within {
-  background: #000000;
+  background: #0c0c0c;
   box-shadow: 0 0 14px currentColor;
 }
 
@@ -567,34 +564,34 @@ img {
 
 .ambient-strip {
   position: relative;
-  height: 7.7vw;
+  height: 58px;
   overflow: hidden;
-  background: #211999;
+  background: #211c98;
 }
 
 .ambient-strip span {
   position: absolute;
   width: 10px;
   height: 10px;
-  background: #00E5FF;
+  background: #00d9ff;
   animation: pixel-drift 3s ease-in-out infinite alternate;
 }
 
 .ambient-strip span:nth-child(1) { top: 22%; left: 6%; }
-.ambient-strip span:nth-child(2) { top: 52%; left: 20%; background: #211999; animation-delay: -1s; }
+.ambient-strip span:nth-child(2) { top: 52%; left: 20%; background: #1642bb; animation-delay: -1s; }
 .ambient-strip span:nth-child(3) { top: 16%; left: 42%; animation-delay: -1.6s; }
-.ambient-strip span:nth-child(4) { top: 62%; left: 57%; background: #211999; animation-delay: -0.5s; }
+.ambient-strip span:nth-child(4) { top: 62%; left: 57%; background: #1642bb; animation-delay: -0.5s; }
 .ambient-strip span:nth-child(5) { top: 27%; left: 74%; animation-delay: -2s; }
-.ambient-strip span:nth-child(6) { top: 58%; left: 88%; background: #211999; animation-delay: -1.2s; }
+.ambient-strip span:nth-child(6) { top: 58%; left: 88%; background: #1642bb; animation-delay: -1.2s; }
 .ambient-strip span:nth-child(7) { top: 12%; left: 96%; animation-delay: -0.8s; }
 
 .game-footer {
   position: relative;
-  height: 36.82vw;
+  height: 315px;
   overflow: hidden;
   background:
-    radial-gradient(#0D4D0D 0 3px, transparent 3.5px) 8% 80% / 150px 100px,
-    radial-gradient(#0A330A 0 3px, transparent 3.5px) 90% 50% / 180px 110px,
+    radial-gradient(#063f0b 0 3px, transparent 3.5px) 8% 80% / 150px 100px,
+    radial-gradient(#092b0a 0 3px, transparent 3.5px) 90% 50% / 180px 110px,
     #000;
 }
 
@@ -628,7 +625,7 @@ img {
 }
 
 .level {
-  color: #FF0000;
+  color: #ff1018;
   font-size: 16px;
   font-weight: 700;
 }
@@ -641,9 +638,9 @@ img {
   width: 55%;
   min-height: 68px;
   padding: 10px 14px;
-  border: 3px solid #FFFFFF;
-  background: #000000;
-  color: #00FF1A;
+  border: 3px solid #fff;
+  background: #050505;
+  color: #00f522;
   font-size: clamp(13px, 2.3vw, 19px);
   font-weight: 700;
   line-height: 1.2;
@@ -699,7 +696,7 @@ img {
   align-items: center;
   justify-content: center;
   padding-top: 10px;
-  background: #FFFFFF;
+  background: #fff;
   color: #000;
   clip-path: polygon(0 100%, 0 20%, 18% 20%, 18% 0, 82% 0, 82% 20%, 100% 20%, 100% 100%);
   font-family: var(--pixel);
@@ -719,20 +716,19 @@ img {
   bottom: 0;
   left: 0;
   height: 30px;
-  border-top: 7px solid #0D4D0D;
+  border-top: 7px solid #063e0c;
   background:
-    repeating-conic-gradient(#0D4D0D 0 25%, #0A330A 0 50%) 0 0 / 24px 24px;
+    repeating-conic-gradient(#06430e 0 25%, #092b0c 0 50%) 0 0 / 24px 24px;
 }
 
 .poster-footer {
-  height: 10.83vw;
-  min-height: 0;
+  min-height: 50px;
   padding: 12px 9px 9px;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  background: #FFFFFF;
+  background: #f7f7f7;
   color: #000;
   font-size: clamp(10px, 1.9vw, 15px);
   font-weight: 700;
@@ -741,13 +737,13 @@ img {
 }
 
 
-/* Poster sections scale from the viewport width to match the supplied desktop frame. */
-@supports (width: 1vw) {
+/* High-resolution poster scaling: the original reference is 795 × 2048,
+   while the Figma frame is 1920 × 4944. Every section scales from one width. */
+@supports (width: 1cqw) {
   .poster-shell {
-    width: 100%;
-    max-width: none;
+    width: min(calc(100% - clamp(20px, 2.5vw, 48px)), 1920px);
     min-height: 0;
-    margin-inline: 0;
+    margin-inline: auto;
     container-type: inline-size;
   }
 
@@ -755,52 +751,52 @@ img {
     background: repeating-linear-gradient(
       to bottom,
       transparent 0,
-      transparent 0.38vw,
-      rgb(255 255 255 / 9%) 0.5vw
+      transparent 0.38cqw,
+      rgb(255 255 255 / 9%) 0.5cqw
     );
   }
 
   .hero {
-    height: 56.4vw;
+    height: 56.1cqw;
   }
 
   .hero-word {
-    font-size: 4.28vw;
-    text-shadow: 0.25vw 0.25vw 0 #000;
+    font-size: 4.28cqw;
+    text-shadow: 0.25cqw 0.25cqw 0 #000;
   }
 
   .gift-stage {
-    width: 25.8vw;
+    width: 25.8cqw;
   }
 
   .gift-stage:hover .gift-character,
   .gift-stage:focus-visible .gift-character {
-    transform: translateY(-3.27vw) scale(1);
+    transform: translateY(-3.27cqw) scale(1);
   }
 
   .gift-stage:hover .gift-lid,
   .gift-stage:focus-visible .gift-lid {
-    transform: translate(2.77vw, -7.8vw) rotate(18deg);
+    transform: translate(2.77cqw, -7.8cqw) rotate(18deg);
   }
 
   .gift-spark {
-    font-size: 3.02vw;
+    font-size: 3.02cqw;
   }
 
   .ticker {
-    height: 7.81vw;
-    border-top-width: 0.38vw;
-    border-bottom-width: 0.5vw;
+    height: 7.3cqw;
+    border-top-width: 0.38cqw;
+    border-bottom-width: 0.5cqw;
   }
 
   .ticker-track span {
-    font-size: 4.65vw;
+    font-size: 4.65cqw;
   }
 
   .event-section {
-    height: 46.875vw;
+    height: 46.29cqw;
     min-height: 0;
-    border-bottom-width: 1vw;
+    border-bottom-width: 1cqw;
   }
 
   .event-art {
@@ -810,234 +806,234 @@ img {
 
   .event-card {
     height: 100%;
-    padding: 2.77vw 2.26vw 2.01vw;
-    border-left-width: 0.63vw;
+    padding: 2.77cqw 2.26cqw 2.01cqw;
+    border-left-width: 0.63cqw;
   }
 
   .pumpkin {
-    width: 25.91vw;
+    width: 25.91cqw;
   }
 
   .pumpkin-caption {
-    bottom: 1.76vw;
-    font-size: 1.51vw;
+    bottom: 1.76cqw;
+    font-size: 1.51cqw;
   }
 
   .event-card .eyebrow {
-    margin-bottom: 0.88vw;
-    font-size: 1.63vw;
+    margin-bottom: 0.88cqw;
+    font-size: 1.63cqw;
   }
 
   .event-card h1 {
-    margin-bottom: 2.14vw;
-    font-size: 4.91vw;
+    margin-bottom: 2.14cqw;
+    font-size: 4.91cqw;
   }
 
   .meta-label {
-    margin-bottom: 0.38vw;
-    font-size: 1.51vw;
+    margin-bottom: 0.38cqw;
+    font-size: 1.51cqw;
   }
 
   .event-meta strong {
-    font-size: 5.53vw;
+    font-size: 5.53cqw;
   }
 
   .event-dash {
-    height: 0.38vw;
-    margin: 2.01vw 0 1.51vw;
+    height: 0.38cqw;
+    margin: 2.01cqw 0 1.51cqw;
   }
 
   .event-copy {
-    margin-bottom: 1.26vw;
-    font-size: 1.51vw;
+    margin-bottom: 1.26cqw;
+    font-size: 1.51cqw;
   }
 
   .barcode {
-    height: 3.52vw;
-    margin: 1.26vw 0.5vw 0.63vw;
+    height: 3.52cqw;
+    margin: 1.26cqw 0.5cqw 0.63cqw;
   }
 
   .ticket-number {
-    font-size: 1.13vw;
+    font-size: 1.13cqw;
   }
 
   .masks-section {
-    height: 40.3vw;
+    height: 43.65cqw;
     min-height: 0;
-    padding: 2.26vw 2.26vw 2.77vw;
+    padding: 2.26cqw 2.26cqw 2.77cqw;
   }
 
   .masks-section h2 {
-    margin-bottom: 3.02vw;
-    font-size: 4.65vw;
+    margin-bottom: 3.02cqw;
+    font-size: 4.65cqw;
   }
 
   .masks-grid {
-    gap: 2.77vw;
+    gap: 2.77cqw;
   }
 
   .mask-visual {
-    width: 21.38vw;
-    height: 17.86vw;
-    margin-bottom: 1vw;
+    width: 21.38cqw;
+    height: 17.86cqw;
+    margin-bottom: 1cqw;
   }
 
   .mask-option p {
-    font-size: 2.26vw;
+    font-size: 2.26cqw;
   }
 
   .bat-divider {
-    height: 8.96vw;
-    border-top-width: 0.88vw;
-    border-bottom-width: 0.75vw;
+    height: 8.98cqw;
+    border-top-width: 0.88cqw;
+    border-bottom-width: 0.75cqw;
   }
 
   .bat-flight {
-    left: -19.12vw;
-    width: 19.12vw;
-    height: 15.09vw;
-    background-size: 114.72vw 15.09vw;
+    left: -19.12cqw;
+    width: 19.12cqw;
+    height: 15.09cqw;
+    background-size: 114.72cqw 15.09cqw;
   }
 
   .drinks-section {
-    height: 41.72vw;
-    padding: 0 3.52vw 3.52vw;
+    height: 40.38cqw;
+    padding: 0 3.52cqw 3.52cqw;
   }
 
   .drinks-section h2 {
-    margin: 0 -3.52vw 1.26vw;
-    padding: 1.38vw 1vw 1.13vw;
-    font-size: 4.91vw;
+    margin: 0 -3.52cqw 1.26cqw;
+    padding: 1.38cqw 1cqw 1.13cqw;
+    font-size: 4.91cqw;
   }
 
   .drinks-grid {
-    gap: 1.13vw;
+    gap: 1.13cqw;
   }
 
   .drink-card {
-    min-height: 27.17vw;
-    padding: 2.14vw 1.13vw 1.26vw;
-    border-width: 0.38vw;
+    min-height: 27.17cqw;
+    padding: 2.14cqw 1.13cqw 1.26cqw;
+    border-width: 0.38cqw;
   }
 
   .drink-card img {
-    width: 8.05vw;
-    height: 8.3vw;
-    margin-bottom: 1.38vw;
+    width: 8.05cqw;
+    height: 8.3cqw;
+    margin-bottom: 1.38cqw;
   }
 
   .drink-card h3 {
-    min-height: 2.77vw;
-    margin-bottom: 0.88vw;
-    font-size: 1.89vw;
+    min-height: 2.77cqw;
+    margin-bottom: 0.88cqw;
+    font-size: 1.89cqw;
   }
 
   .drink-card p {
-    font-size: 1.51vw;
+    font-size: 1.51cqw;
   }
 
   .ambient-strip {
-    height: 7.7vw;
+    height: 6.29cqw;
   }
 
   .ambient-strip span {
-    width: 1.26vw;
-    height: 1.26vw;
+    width: 1.26cqw;
+    height: 1.26cqw;
   }
 
   .game-footer {
-    height: 36.82vw;
+    height: 38.99cqw;
   }
 
   .hud {
-    top: 2.01vw;
-    right: 2.26vw;
-    left: 2.01vw;
+    top: 2.01cqw;
+    right: 2.26cqw;
+    left: 2.01cqw;
   }
 
   .health {
-    gap: 1vw;
+    gap: 1cqw;
   }
 
   .health img:first-child {
-    width: 4.4vw;
-    height: 3.77vw;
+    width: 4.4cqw;
+    height: 3.77cqw;
   }
 
   .health .health-bar {
-    width: 11.32vw;
-    height: 2.77vw;
+    width: 11.32cqw;
+    height: 2.77cqw;
   }
 
   .level {
-    font-size: 2.01vw;
+    font-size: 2.01cqw;
   }
 
   .speech-box {
-    top: 2.89vw;
-    min-height: 8.55vw;
-    padding: 1.26vw 1.76vw;
-    border-width: 0.38vw;
-    font-size: 2.39vw;
+    top: 2.89cqw;
+    min-height: 8.55cqw;
+    padding: 1.26cqw 1.76cqw;
+    border-width: 0.38cqw;
+    font-size: 2.39cqw;
   }
 
   .footer-goblin {
-    bottom: 3.4vw;
-    width: 18.87vw;
+    bottom: 3.4cqw;
+    width: 18.87cqw;
   }
 
   .tombstone {
-    bottom: 3.77vw;
-    width: 7.8vw;
-    height: 9.05vw;
-    padding-top: 1.26vw;
-    font-size: 2.26vw;
+    bottom: 3.77cqw;
+    width: 7.8cqw;
+    height: 9.05cqw;
+    padding-top: 1.26cqw;
+    font-size: 2.26cqw;
   }
 
   .tombstone:hover {
-    transform: translateY(-1vw) rotate(4deg);
+    transform: translateY(-1cqw) rotate(4deg);
   }
 
   .ground {
-    height: 3.77vw;
-    border-top-width: 0.88vw;
-    background-size: 3.02vw 3.02vw;
+    height: 3.77cqw;
+    border-top-width: 0.88cqw;
+    background-size: 3.02cqw 3.02cqw;
   }
 
   .poster-footer {
-    height: 10.83vw;
+    height: 4.91cqw;
     min-height: 0;
-    padding: 0.75vw 1.13vw 0.56vw;
-    gap: 1.51vw;
-    font-size: 1.89vw;
+    padding: 0.75cqw 1.13cqw 0.56cqw;
+    gap: 1.51cqw;
+    font-size: 1.89cqw;
   }
 }
 
-@supports (width: 1vw) {
+@supports (width: 1cqw) {
   .event-meta {
-    gap: 0.88vw;
+    gap: 0.88cqw;
   }
 
   .mask-option:hover .mask-visual,
   .mask-option:focus-within .mask-visual {
-    transform: translateY(-1.26vw) rotate(-2deg);
+    transform: translateY(-1.26cqw) rotate(-2deg);
   }
 
   .mask-option:nth-child(2):hover .mask-visual {
-    transform: translateY(-1.26vw) rotate(2deg);
+    transform: translateY(-1.26cqw) rotate(2deg);
   }
 
   .mask-option:nth-child(3):hover .mask-visual {
-    transform: translateY(-1.26vw) rotate(-3deg);
+    transform: translateY(-1.26cqw) rotate(-3deg);
   }
 
   .drink-card:hover,
   .drink-card:focus-within {
-    box-shadow: 0 0 1.76vw currentColor;
+    box-shadow: 0 0 1.76cqw currentColor;
   }
 
   .pumpkin-caption {
-    transform: translateX(-50%) translateY(0.63vw);
+    transform: translateX(-50%) translateY(0.63cqw);
   }
 
   .pumpkin:hover + .pumpkin-caption,
@@ -1046,20 +1042,20 @@ img {
   }
 }
 
-@supports (width: 1vw) {
+@supports (width: 1cqw) {
   .pixel-stars {
     background-size:
-      1.26vw 1.26vw,
-      1.26vw 1.26vw,
-      1.38vw 1.38vw,
-      1.13vw 1.13vw,
-      1vw 1vw;
+      1.26cqw 1.26cqw,
+      1.26cqw 1.26cqw,
+      1.38cqw 1.38cqw,
+      1.13cqw 1.13cqw,
+      1cqw 1cqw;
   }
 
   .game-footer {
     background-size:
-      18.87vw 12.58vw,
-      22.64vw 13.84vw,
+      18.87cqw 12.58cqw,
+      22.64cqw 13.84cqw,
       auto;
   }
 }

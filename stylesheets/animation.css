@@ -26,9 +26,9 @@
   position: absolute;
   inset: 0;
   content: attr(data-text);
-  color: #00E5FF;
+  color: #00eaff;
   opacity: 0;
-  text-shadow: 2px 0 #FF0000;
+  text-shadow: 2px 0 #ff1018;
   animation: glitch-flash 3.1s steps(1, end) infinite;
 }
 
@@ -46,8 +46,8 @@
 .word-12 { animation-delay: -1.6s; }
 
 .glitch-word:nth-of-type(3n)::after {
-  color: #FF0000;
-  text-shadow: -2px 0 #00FF1A;
+  color: #ff1018;
+  text-shadow: -2px 0 #00f522;
 }
 
 @keyframes sparkle-pop {
@@ -127,55 +127,55 @@
 
 
 /* Scale the motion effects with the poster instead of leaving tiny pixel jumps. */
-@supports (width: 1vw) {
+@supports (width: 1cqw) {
   @keyframes glitch-jump {
     0%, 88%, 100% { transform: translate(0, 0) skewX(0); }
-    89% { transform: translate(-0.25vw, 0.13vw) skewX(-5deg); }
-    91% { transform: translate(0.38vw, -0.13vw) skewX(4deg); }
-    93% { transform: translate(-0.13vw, 0) skewX(0); }
-    96% { transform: translate(0.13vw, 0.13vw) skewX(2deg); }
+    89% { transform: translate(-0.25cqw, 0.13cqw) skewX(-5deg); }
+    91% { transform: translate(0.38cqw, -0.13cqw) skewX(4deg); }
+    93% { transform: translate(-0.13cqw, 0) skewX(0); }
+    96% { transform: translate(0.13cqw, 0.13cqw) skewX(2deg); }
   }
 
   @keyframes mask-bounce {
     0%, 100% { translate: 0 0; }
-    35% { translate: 0 -1.63vw; }
-    60% { translate: 0 -0.88vw; }
+    35% { translate: 0 -1.63cqw; }
+    60% { translate: 0 -0.88cqw; }
   }
 
   @keyframes potion-shake {
     0%, 100% { transform: translateX(0) rotate(0); }
-    25% { transform: translateX(-0.38vw) rotate(-5deg); }
-    50% { transform: translateX(0.25vw) rotate(4deg); }
-    75% { transform: translateX(-0.25vw) rotate(-3deg); }
+    25% { transform: translateX(-0.38cqw) rotate(-5deg); }
+    50% { transform: translateX(0.25cqw) rotate(4deg); }
+    75% { transform: translateX(-0.25cqw) rotate(-3deg); }
   }
 
   @keyframes pixel-drift {
     from { transform: translateY(0) scale(0.75); opacity: 0.45; }
-    to { transform: translateY(-1.13vw) scale(1.15); opacity: 1; }
+    to { transform: translateY(-1.13cqw) scale(1.15); opacity: 1; }
   }
 
   @keyframes goblin-idle {
     0%, 100% { transform: translateX(-50%) translateY(0); }
-    50% { transform: translateX(-50%) translateY(-0.63vw); }
+    50% { transform: translateX(-50%) translateY(-0.63cqw); }
   }
 
   @keyframes goblin-notice {
     0%, 100% { transform: translateX(-50%) rotate(0); }
-    25% { transform: translateX(-50%) rotate(-5deg) translateY(-0.63vw); }
+    25% { transform: translateX(-50%) rotate(-5deg) translateY(-0.63cqw); }
     55% { transform: translateX(-50%) rotate(5deg); }
   }
 }
 
 
-@supports (width: 1vw) {
+@supports (width: 1cqw) {
   @keyframes bat-frames {
     from { background-position: 0 0; }
-    to { background-position: -114.72vw 0; }
+    to { background-position: -114.72cqw 0; }
   }
 
   @keyframes bat-fly {
-    from { left: -19.12vw; }
-    to { left: calc(100% + 19.12vw); }
+    from { left: -19.12cqw; }
+    to { left: calc(100% + 19.12cqw); }
   }
 }
 
@@ -207,13 +207,13 @@
 }
 
 .drinks-section h2.glitch-heading::before {
-  color: #FF0000;
-  text-shadow: 1px 0 #00E5FF;
+  color: #ff1018;
+  text-shadow: 1px 0 #00eaff;
 }
 
 .drinks-section h2.glitch-heading::after {
-  color: #00E5FF;
-  text-shadow: -1px 0 #FF0000;
+  color: #00eaff;
+  text-shadow: -1px 0 #ff1018;
 }
 
 .drinks-section h2.glitch-heading:hover,
@@ -300,7 +300,7 @@
   .drinks-section h2.glitch-heading:hover,
   .drinks-section h2.glitch-heading:focus-visible {
     animation: none;
-    text-shadow: 1px 0 #FF0000, -1px 0 #00E5FF;
+    text-shadow: 1px 0 #ff1018, -1px 0 #00eaff;
   }
 
   .drinks-section h2.glitch-heading:hover::before,
