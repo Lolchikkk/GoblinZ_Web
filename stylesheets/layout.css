@@ -196,8 +196,6 @@ img {
   align-items: center;
   background: #f00b13;
   color: #050505;
-  border-top: 0.1875rem solid #ff3030;
-  border-bottom: 0.25rem solid #fff;
 }
 
 .ticker-track {
@@ -787,8 +785,6 @@ img {
 
   .ticker {
     height: 7.3cqw;
-    border-top-width: 0.38cqw;
-    border-bottom-width: 0.5cqw;
   }
 
   .ticker-track span {
