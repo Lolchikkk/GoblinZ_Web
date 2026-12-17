@@ -1069,12 +1069,13 @@ img {
   }
 
   .footer-goblin {
-    bottom: 3.4cqw;
+    bottom: 12.08cqw;
     width: 18.87cqw;
   }
 
   .tombstone {
-    bottom: 3.77cqw;
+    z-index: 3;
+    bottom: 12.08cqw;
     width: 7.8cqw;
     height: 9.05cqw;
     padding-top: 1.26cqw;
@@ -1086,7 +1087,7 @@ img {
   }
 
   .ground {
-    height: 3.8cqw;
+    height: 12.08cqw;
     border-top-width: 0;
     background-size: 3.02cqw 3.02cqw;
   }
