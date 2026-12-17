@@ -767,8 +767,8 @@ img {
   right: 0;
   bottom: 0;
   left: 0;
-  height: 6rem;
-  border-top: 0;
+  height: 3.4375rem;
+  border-top: 0.4375rem solid #063e0c;
   background:
     repeating-conic-gradient(#06430e 0 25%, #092b0c 0 50%) 0 0 / 1.5rem 1.5rem;
 }
@@ -1086,8 +1086,8 @@ img {
   }
 
   .ground {
-    height: 12.08cqw;
-    border-top-width: 0;
+    height: 6.92cqw;
+    border-top-width: 0.88cqw;
     background-size: 3.02cqw 3.02cqw;
   }
 
