@@ -1,81 +1,31 @@
 /* Адаптивные композиции постера: размеры плавно масштабируются через cqw,
    контрольные точки перестраивают сетки под планшет и телефон. */
 @media (max-width: 56rem) {
-  .poster-shell {
-    width: min(100%, 48rem);
-  }
-
-  .event-section {
-    grid-template-columns: 0.9fr 1.1fr;
-  }
-
-  .event-card {
-    padding: 2.4cqw 2.2cqw;
-  }
-
-  .drinks-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .drinks-section {
-    height: auto;
-    padding-bottom: 3.5cqw;
-  }
-
-  .drink-card {
-    min-height: 23cqw;
-  }
+  .poster-shell { width: min(100%, 48rem); }
+  .event-section { grid-template-columns: 0.9fr 1.1fr; }
+  .event-card { padding: 2.4cqw 2.2cqw; }
+  .drinks-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .drinks-section { height: auto; padding-bottom: 3.5cqw; }
+  .drink-card { min-height: 23cqw; }
 }
 
 @media (max-width: 38.75rem) {
-  .poster-shell {
-    width: 100%;
-  }
-
-  .hero {
-    height: 112cqw;
-  }
-
-  .hero-word {
-    font-size: 6.2cqw;
-  }
-
-  .gift-stage {
-    top: 39%;
-    width: 48cqw;
-  }
-
+  .poster-shell { width: 100%; }
+  .hero { height: 112cqw; }
+  .hero-word { font-size: 6.2cqw; }
+  .gift-stage { top: 39%; width: 48cqw; }
   .gift-stage:hover .gift-lid,
-  .gift-stage:focus-visible .gift-lid {
-    transform: translate(5cqw, -12cqw) rotate(18deg);
-  }
-
-  .ticker {
-    height: 11cqw;
-    margin-bottom: 2cqw;
-  }
-
-  .ticker-track span {
-    font-size: 7cqw;
-  }
-
+  .gift-stage:focus-visible .gift-lid { transform: translate(5cqw, -12cqw) rotate(18deg); }
+  .ticker { height: 11cqw; margin-bottom: 2cqw; }
+  .ticker-track span { font-size: 7cqw; }
   .event-section {
     display: flex;
     flex-direction: column;
     height: auto;
     margin-bottom: 2cqw;
   }
-
-  .event-art {
-    width: 100%;
-    height: 68cqw;
-    min-height: 0;
-  }
-
-  .pumpkin {
-    width: 35cqw;
-  }
-
+  .event-art { width: 100%; height: 68cqw; min-height: 0; }
+  .pumpkin { width: 35cqw; }
   .event-card {
     width: 100%;
     height: auto;
@@ -84,133 +34,69 @@
     border-left: 0;
     border-top: 1cqw solid #050505;
   }
-
   .event-card .eyebrow,
-  .meta-label {
-    font-size: max(0.625rem, 2.8cqw);
-  }
-
-  .event-card h1 {
-    margin-bottom: 4cqw;
-    font-size: 8cqw;
-  }
-
-  .event-meta strong {
-    font-size: 9cqw;
-  }
-
+  .meta-label { font-size: max(0.625rem, 2.8cqw); }
+  .event-card h1 { margin-bottom: 4cqw; font-size: 8cqw; }
+  .event-meta strong { font-size: 9cqw; }
   .event-copy,
-  .drink-card p {
-    font-size: max(0.625rem, 2.5cqw);
-  }
+  .drink-card p { font-size: max(0.625rem, 2.5cqw); }
+  .event-copy { margin-bottom: 2.5cqw; }
+  .barcode { height: 6cqw; margin-top: 3cqw; }
 
-  .event-copy {
-    margin-bottom: 2.5cqw;
-  }
-
-  .barcode {
-    height: 6cqw;
-    margin-top: 3cqw;
-  }
-
-  .masks-section {
-    height: auto;
-    min-height: 0;
-    padding: 6cqw 4cqw 7cqw;
-  }
-
-  .masks-section h2 {
-    margin-bottom: 5cqw;
-    font-size: 6.2cqw;
-  }
-
+  .masks-section { height: auto; min-height: 0; padding: 6cqw 4cqw 7cqw; }
+  .masks-section h2 { margin-bottom: 5cqw; font-size: 6.2cqw; }
   .masks-grid {
-    gap: 2cqw;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 5cqw;
   }
-
   .mask-visual {
-    width: 27cqw;
-    height: 29cqw;
-    margin-bottom: 2cqw;
+    width: 38cqw;
+    height: 38cqw;
+    margin-bottom: 0;
   }
+  .mask-option p { display: none; }
 
-  .mask-option p {
-    font-size: max(0.5rem, 2.26cqw);
-    white-space: normal;
-  }
-
-  .bat-divider {
-    height: 12cqw;
-  }
-
-  .drinks-section {
-    height: auto;
-    padding: 0 4cqw 6cqw;
-  }
-
+  .bat-divider { height: 12cqw; }
+  .drinks-section { height: auto; padding: 0 4cqw 6cqw; }
   .drinks-section h2 {
     margin: 0 -4cqw 3cqw;
     padding: 2.5cqw 1cqw;
     font-size: 6.3cqw;
   }
-
   .drinks-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: minmax(0, 1fr);
     gap: 3cqw;
   }
-
   .drink-card {
-    min-height: 47cqw;
-    padding: 4cqw 2.5cqw;
+    min-height: 0;
+    padding: 4cqw 5cqw;
     border-width: 0.7cqw;
   }
-
-  .drink-card img {
-    width: 16cqw;
-    height: 16cqw;
-    margin-bottom: 3cqw;
-  }
-
+  .drink-card img { width: 18cqw; height: 18cqw; margin-bottom: 2cqw; }
   .drink-card h3 {
     min-height: 0;
     margin-bottom: 2cqw;
-    font-size: max(0.625rem, 3cqw);
+    font-size: max(0.75rem, 3.5cqw);
     white-space: normal;
   }
 
-  .ambient-strip {
-    height: 10cqw;
-  }
-
-  .game-footer {
-    height: 58cqw;
-  }
-
+  .ambient-strip { height: 10cqw; }
+  .game-footer { height: 100cqw; }
+  .hud { top: 5cqw; right: 5cqw; left: 5cqw; }
   .speech-box {
-    top: 12cqw;
-    left: 12%;
-    width: 76%;
-    min-height: 14cqw;
-    padding: 2cqw;
+    top: 16cqw;
+    left: 4%;
+    width: 92%;
+    min-height: 17cqw;
+    padding: 2.5cqw 3cqw;
     font-size: 3.3cqw;
+    opacity: 1;
+    visibility: visible;
+    transform: none;
   }
-
-  .footer-goblin {
-    width: 29cqw;
-  }
-
-  .tombstone {
-    right: 6%;
-    width: 11cqw;
-    height: 13cqw;
-    font-size: 3cqw;
-  }
-
-  .ground {
-    height: 12cqw;
-    background-size: 6cqw 6cqw;
-  }
-
+  .footer-goblin { bottom: 12cqw; width: 38cqw; }
+  .tombstone { right: 6%; bottom: 12cqw; width: 13cqw; height: 16cqw; font-size: 3.5cqw; }
+  .ground { height: 7cqw; background-size: 4cqw 4cqw; }
   .poster-footer {
     min-height: 10cqw;
     height: auto;
