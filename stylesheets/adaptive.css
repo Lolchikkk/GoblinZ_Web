@@ -271,3 +271,22 @@
     transition-duration: 0.01ms !important;
   }
 }
+/* Тонкая подгонка рамок и межблочных расстояний по артбордам. */
+@media (min-width: 38.8125rem) and (max-width: 56rem) {
+  .event-section {
+    width: 93.75cqw;
+    grid-template-columns: 0.9032fr 1fr;
+    gap: 1.5625cqw;
+    margin-inline: auto;
+  }
+  .bat-divider { margin-bottom: 1.823cqw; }
+  .drinks-section h2 { margin-bottom: 3.46cqw; }
+  .drink-card:nth-child(-n + 2) { min-height: 29.4271cqw; }
+  .drink-card:nth-child(n + 3) { min-height: 26.8229cqw; }
+  .poster-footer { margin-top: 3.3854cqw; }
+}
+
+@media (max-width: 38.75rem) {
+  .drink-card:first-child { height: 58.4722cqw; }
+  .drink-card:nth-child(n + 2) { height: 53.1944cqw; }
+}
