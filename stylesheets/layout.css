@@ -483,6 +483,15 @@ img {
     bat-fly 10s linear infinite;
 }
 
+.bat-flight-reverse {
+  top: 38%;
+  transform: translateY(-50%) scaleX(-1);
+  animation:
+    bat-frames 820ms steps(6, end) infinite,
+    bat-fly-reverse 12s linear infinite;
+  animation-delay: -410ms, -5.5s;
+}
+
 .drinks-section {
   padding: 0 1.75rem 1.75rem;
   background: #000;
