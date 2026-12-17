@@ -20,7 +20,7 @@ html {
 }
 
 body {
-  min-width: 320px;
+  min-width: 20rem;
   margin: 0;
   background: #101010;
   color: var(--white);
@@ -37,7 +37,7 @@ img {
 
 .poster-shell {
   position: relative;
-  width: min(calc(100% - clamp(20px, 3vw, 40px)), 795px);
+  width: min(calc(100% - clamp(1.25rem, 3vw, 2.5rem)), 49.6875rem);
   min-height: 100vh;
   margin: 0 auto;
   overflow: hidden;
@@ -55,15 +55,15 @@ img {
   background: repeating-linear-gradient(
     to bottom,
     transparent 0,
-    transparent 3px,
-    rgb(255 255 255 / 9%) 4px
+    transparent 0.1875rem,
+    rgb(255 255 255 / 9%) 0.25rem
   );
   mix-blend-mode: soft-light;
 }
 
 .hero {
   position: relative;
-  height: 435px;
+  height: 27.1875rem;
   overflow: hidden;
   background: #000;
 }
@@ -72,12 +72,12 @@ img {
   position: absolute;
   z-index: 2;
   display: block;
-  font-size: clamp(17px, 4.1vw, 34px);
+  font-size: clamp(1.0625rem, 4.1vw, 2.125rem);
   font-weight: 700;
   line-height: 1;
   white-space: nowrap;
   letter-spacing: 0.015em;
-  text-shadow: 2px 2px 0 #000;
+  text-shadow: 0.125rem 0.125rem 0 #000;
 }
 
 .word-red { color: var(--red); }
@@ -103,7 +103,7 @@ img {
   z-index: 3;
   top: 39%;
   left: 50%;
-  width: clamp(170px, 28vw, 205px);
+  width: clamp(10.625rem, 28vw, 12.8125rem);
   aspect-ratio: 1.4 / 1;
   margin: 0;
   transform: translateX(-50%);
@@ -128,7 +128,7 @@ img {
   width: 54%;
   height: 105%;
   opacity: 0;
-  transform: translateY(28px) scale(0.55);
+  transform: translateY(1.75rem) scale(0.55);
   transform-origin: bottom center;
   transition:
     opacity 180ms steps(3, end),
@@ -155,17 +155,17 @@ img {
 .gift-stage:hover .gift-character,
 .gift-stage:focus-visible .gift-character {
   opacity: 1;
-  transform: translateY(-26px) scale(1);
+  transform: translateY(-1.625rem) scale(1);
 }
 
 .gift-stage:hover .gift-lid,
 .gift-stage:focus-visible .gift-lid {
-  transform: translate(22px, -62px) rotate(18deg);
+  transform: translate(1.375rem, -3.875rem) rotate(18deg);
 }
 
 .gift-stage:hover .gift-lower,
 .gift-stage:focus-visible .gift-lower {
-  transform: scale(0.96, 0.94) translateY(5px);
+  transform: scale(0.96, 0.94) translateY(0.3125rem);
 }
 
 .gift-spark {
@@ -173,7 +173,7 @@ img {
   z-index: 4;
   color: #fff;
   opacity: 0;
-  font-size: 24px;
+  font-size: 1.5rem;
   transition: opacity 160ms ease;
 }
 
@@ -189,15 +189,13 @@ img {
 .ticker {
   position: relative;
   z-index: 4;
-  margin-bottom: 12px;
-  height: 59px;
+  margin-bottom: 0.75rem;
+  height: 3.6875rem;
   overflow: hidden;
   display: flex;
   align-items: center;
   background: #f00b13;
   color: #050505;
-  border-top: 3px solid #ff3030;
-  border-bottom: 4px solid #fff;
 }
 
 .ticker-track {
@@ -210,7 +208,7 @@ img {
 .ticker-track span {
   flex: 0 0 auto;
   padding-right: 0.1em;
-  font-size: clamp(22px, 4.2vw, 37px);
+  font-size: clamp(1.375rem, 4.2vw, 2.3125rem);
   font-weight: 700;
   line-height: 1;
 }
@@ -218,16 +216,16 @@ img {
 .event-section {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  margin-bottom: 12px;
-  min-height: 360px;
+  margin-bottom: 0.75rem;
+  min-height: 22.5rem;
   background: #000;
-  border-bottom: 8px solid #201b93;
+  border-bottom: 0.5rem solid #201b93;
 }
 
 .event-art {
   position: relative;
   min-width: 0;
-  min-height: 360px;
+  min-height: 22.5rem;
   overflow: hidden;
   background: #000;
 }
@@ -252,7 +250,7 @@ img {
   z-index: 2;
   top: 50%;
   left: 50%;
-  width: min(56%, 206px);
+  width: min(56%, 12.875rem);
   aspect-ratio: 206 / 186;
   transform: translate(-50%, -46%);
   cursor: pointer;
@@ -278,13 +276,13 @@ img {
 
 .pumpkin-caption {
   position: absolute;
-  bottom: 14px;
+  bottom: 0.875rem;
   left: 50%;
   color: #ff9900;
-  font-size: 12px;
+  font-size: 0.75rem;
   letter-spacing: 0.1em;
   opacity: 0;
-  transform: translateX(-50%) translateY(5px);
+  transform: translateX(-50%) translateY(0.3125rem);
   transition: 180ms ease;
 }
 
@@ -297,23 +295,23 @@ img {
 .event-card {
   position: relative;
   min-width: 0;
-  padding: 22px 18px 16px;
+  padding: 1.375rem 1.125rem 1rem;
   overflow: hidden;
   background: #00f51d;
   color: #000;
-  border-left: 5px solid #050505;
+  border-left: 0.3125rem solid #050505;
 }
 
 .eyebrow {
-  margin-bottom: 7px;
-  font-size: 13px;
+  margin-bottom: 0.4375rem;
+  font-size: 0.8125rem;
   font-weight: 700;
   letter-spacing: 0.04em;
 }
 
 .event-card h1 {
-  margin: 0 0 17px;
-  font-size: clamp(24px, 4.8vw, 39px);
+  margin: 0 0 1.0625rem;
+  font-size: clamp(1.5rem, 4.8vw, 2.4375rem);
   font-weight: 700;
   line-height: 1.13;
   letter-spacing: 0.015em;
@@ -322,50 +320,50 @@ img {
 .event-meta {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 7px;
+  gap: 0.4375rem;
   align-items: end;
 }
 
 .meta-label {
   display: block;
-  margin-bottom: 3px;
-  font-size: 12px;
+  margin-bottom: 0.1875rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.08em;
 }
 
 .event-meta strong {
   display: block;
-  font-size: clamp(29px, 5.2vw, 44px);
+  font-size: clamp(1.8125rem, 5.2vw, 2.75rem);
   font-weight: 700;
   line-height: 1;
   white-space: nowrap;
 }
 
 .event-dash {
-  height: 3px;
-  margin: 16px 0 12px;
-  background: repeating-linear-gradient(to right, #000 0 7px, transparent 7px 12px);
+  height: 0.1875rem;
+  margin: 1rem 0 0.75rem;
+  background: repeating-linear-gradient(to right, #000 0 0.4375rem, transparent 0.4375rem 0.75rem);
 }
 
 .event-copy {
-  margin: 0 0 10px;
-  font-size: 12px;
+  margin: 0 0 0.625rem;
+  font-size: 0.75rem;
   font-weight: 600;
   line-height: 1.32;
 }
 
 .barcode {
-  height: 28px;
-  margin: 10px 4px 5px;
+  height: 1.75rem;
+  margin: 0.625rem 0.25rem 0.3125rem;
   background: repeating-linear-gradient(
     to right,
-    #000 0 2px,
-    transparent 2px 4px,
-    #000 4px 5px,
-    transparent 5px 8px,
-    #000 8px 12px,
-    transparent 12px 14px
+    #000 0 0.125rem,
+    transparent 0.125rem 0.25rem,
+    #000 0.25rem 0.3125rem,
+    transparent 0.3125rem 0.5rem,
+    #000 0.5rem 0.75rem,
+    transparent 0.75rem 0.875rem
   );
   transform: scaleY(0.85);
   transform-origin: bottom;
@@ -374,15 +372,15 @@ img {
 .ticket-number {
   display: block;
   text-align: right;
-  font-size: 9px;
+  font-size: 0.5625rem;
   font-weight: 700;
   letter-spacing: 0.16em;
 }
 
 .masks-section {
   position: relative;
-  min-height: 310px;
-  padding: 18px 18px 22px;
+  min-height: 19.375rem;
+  padding: 1.125rem 1.125rem 1.375rem;
   overflow: hidden;
   background: #211c98;
   color: var(--cyan);
@@ -391,9 +389,9 @@ img {
 .masks-section h2 {
   position: relative;
   z-index: 1;
-  margin: 0 0 24px;
+  margin: 0 0 1.5rem;
   text-align: center;
-  font-size: clamp(25px, 4.5vw, 37px);
+  font-size: clamp(1.5625rem, 4.5vw, 2.3125rem);
   font-weight: 700;
   letter-spacing: 0.025em;
 }
@@ -404,11 +402,11 @@ img {
   opacity: 0.65;
   pointer-events: none;
   background:
-    linear-gradient(var(--cyan), var(--cyan)) 3% 6% / 10px 10px no-repeat,
-    linear-gradient(var(--cyan), var(--cyan)) 97% 9% / 10px 10px no-repeat,
-    linear-gradient(#134bc2, #134bc2) 28% 80% / 11px 11px no-repeat,
-    linear-gradient(#134bc2, #134bc2) 70% 76% / 9px 9px no-repeat,
-    linear-gradient(var(--cyan), var(--cyan)) 94% 84% / 8px 8px no-repeat;
+    linear-gradient(var(--cyan), var(--cyan)) 3% 6% / 0.625rem 0.625rem no-repeat,
+    linear-gradient(var(--cyan), var(--cyan)) 97% 9% / 0.625rem 0.625rem no-repeat,
+    linear-gradient(#134bc2, #134bc2) 28% 80% / 0.6875rem 0.6875rem no-repeat,
+    linear-gradient(#134bc2, #134bc2) 70% 76% / 0.5625rem 0.5625rem no-repeat,
+    linear-gradient(var(--cyan), var(--cyan)) 94% 84% / 0.5rem 0.5rem no-repeat;
   animation: stars-flicker 2.2s steps(2, end) infinite;
 }
 
@@ -417,7 +415,7 @@ img {
   z-index: 1;
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 22px;
+  gap: 1.375rem;
   align-items: end;
 }
 
@@ -428,9 +426,9 @@ img {
 
 .mask-visual {
   position: relative;
-  width: min(100%, 170px);
-  height: 142px;
-  margin: 0 auto 8px;
+  width: min(100%, 10.625rem);
+  height: 8.875rem;
+  margin: 0 auto 0.5rem;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -447,38 +445,38 @@ img {
 
 .mask-option:hover .mask-visual,
 .mask-option:focus-within .mask-visual {
-  transform: translateY(-10px) rotate(-2deg);
+  transform: translateY(-0.625rem) rotate(-2deg);
   animation: mask-bounce 520ms ease-in-out;
 }
 
-.mask-option:nth-child(2):hover .mask-visual { transform: translateY(-10px) rotate(2deg); }
-.mask-option:nth-child(3):hover .mask-visual { transform: translateY(-10px) rotate(-3deg); }
+.mask-option:nth-child(2):hover .mask-visual { transform: translateY(-0.625rem) rotate(2deg); }
+.mask-option:nth-child(3):hover .mask-visual { transform: translateY(-0.625rem) rotate(-3deg); }
 
 .mask-option p {
   margin: 0;
-  font-size: clamp(13px, 2.5vw, 18px);
+  font-size: clamp(0.8125rem, 2.5vw, 1.125rem);
   font-weight: 700;
   white-space: nowrap;
 }
 
 .bat-divider {
   position: relative;
-  height: 75px;
+  height: 4.6875rem;
   overflow: hidden;
   background: #000;
-  border-top: 7px solid #000;
-  border-bottom: 6px solid #080808;
+  border-top: 0.4375rem solid #000;
+  border-bottom: 0.375rem solid #080808;
 }
 
 .bat-flight {
   position: absolute;
   top: 50%;
-  left: -152px;
-  width: 152px;
-  height: 120px;
+  left: -9.5rem;
+  width: 9.5rem;
+  height: 7.5rem;
   background-image: url("../images/bat-sprite-x8.png");
   background-repeat: no-repeat;
-  background-size: 912px 120px;
+  background-size: 57rem 7.5rem;
   image-rendering: pixelated;
   transform: translateY(-50%);
   animation:
@@ -487,17 +485,17 @@ img {
 }
 
 .drinks-section {
-  padding: 0 28px 28px;
+  padding: 0 1.75rem 1.75rem;
   background: #000;
 }
 
 .drinks-section h2 {
-  margin: 0 -28px 10px;
-  padding: 11px 8px 9px;
+  margin: 0 -1.75rem 0.625rem;
+  padding: 0.6875rem 0.5rem 0.5625rem;
   background: #ff9900;
   color: #050505;
   text-align: center;
-  font-size: clamp(26px, 4.5vw, 39px);
+  font-size: clamp(1.625rem, 4.5vw, 2.4375rem);
   font-weight: 700;
   letter-spacing: 0.015em;
 }
@@ -505,14 +503,14 @@ img {
 .drinks-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 9px;
+  gap: 0.5625rem;
 }
 
 .drink-card {
   min-width: 0;
-  min-height: 216px;
-  padding: 17px 9px 10px;
-  border: 3px solid currentColor;
+  min-height: 13.5rem;
+  padding: 1.0625rem 0.5625rem 0.625rem;
+  border: 0.1875rem solid currentColor;
   background: #000;
   text-align: center;
   transform: translateZ(0);
@@ -527,18 +525,18 @@ img {
 .drink-cyan { color: #00d9ff; }
 
 .drink-card img {
-  width: 64px;
-  height: 66px;
-  margin: 0 auto 11px;
+  width: 4rem;
+  height: 4.125rem;
+  margin: 0 auto 0.6875rem;
   object-fit: contain;
   image-rendering: pixelated;
   transition: transform 180ms steps(3, end);
 }
 
 .drink-card h3 {
-  min-height: 22px;
-  margin: 0 0 7px;
-  font-size: clamp(11px, 1.8vw, 15px);
+  min-height: 1.375rem;
+  margin: 0 0 0.4375rem;
+  font-size: clamp(0.6875rem, 1.8vw, 0.9375rem);
   font-weight: 700;
   line-height: 1.1;
   white-space: nowrap;
@@ -547,14 +545,14 @@ img {
 .drink-card p {
   margin: 0;
   color: #f2f2f2;
-  font-size: clamp(10px, 1.5vw, 12px);
+  font-size: clamp(0.625rem, 1.5vw, 0.75rem);
   line-height: 1.2;
 }
 
 .drink-card:hover,
 .drink-card:focus-within {
   background: #0c0c0c;
-  box-shadow: 0 0 14px currentColor;
+  box-shadow: 0 0 0.875rem currentColor;
 }
 
 .drink-card:hover img,
@@ -564,15 +562,15 @@ img {
 
 .ambient-strip {
   position: relative;
-  height: 58px;
+  height: 3.625rem;
   overflow: hidden;
   background: #211c98;
 }
 
 .ambient-strip span {
   position: absolute;
-  width: 10px;
-  height: 10px;
+  width: 0.625rem;
+  height: 0.625rem;
   background: #00d9ff;
   animation: pixel-drift 3s ease-in-out infinite alternate;
 }
@@ -587,20 +585,20 @@ img {
 
 .game-footer {
   position: relative;
-  height: 315px;
+  height: 19.6875rem;
   overflow: hidden;
   background:
-    radial-gradient(#063f0b 0 3px, transparent 3.5px) 8% 80% / 150px 100px,
-    radial-gradient(#092b0a 0 3px, transparent 3.5px) 90% 50% / 180px 110px,
+    radial-gradient(#063f0b 0 0.1875rem, transparent 0.21875rem) 8% 80% / 9.375rem 6.25rem,
+    radial-gradient(#092b0a 0 0.1875rem, transparent 0.21875rem) 90% 50% / 11.25rem 6.875rem,
     #000;
 }
 
 .hud {
   position: absolute;
   z-index: 4;
-  top: 16px;
-  right: 18px;
-  left: 16px;
+  top: 1rem;
+  right: 1.125rem;
+  left: 1rem;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -609,45 +607,45 @@ img {
 .health {
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 0.5rem;
 }
 
 .health img:first-child {
-  width: 35px;
-  height: 30px;
+  width: 2.1875rem;
+  height: 1.875rem;
   object-fit: contain;
 }
 
 .health .health-bar {
-  width: 90px;
-  height: 22px;
+  width: 5.625rem;
+  height: 1.375rem;
   object-fit: contain;
 }
 
 .level {
   color: #ff1018;
-  font-size: 16px;
+  font-size: 1rem;
   font-weight: 700;
 }
 
 .speech-box {
   position: absolute;
   z-index: 3;
-  top: 23px;
+  top: 1.4375rem;
   left: 27%;
   width: 55%;
-  min-height: 68px;
-  padding: 10px 14px;
-  border: 3px solid #fff;
+  min-height: 4.25rem;
+  padding: 0.625rem 0.875rem;
+  border: 0.1875rem solid #fff;
   background: #050505;
   color: #00f522;
-  font-size: clamp(13px, 2.3vw, 19px);
+  font-size: clamp(0.8125rem, 2.3vw, 1.1875rem);
   font-weight: 700;
   line-height: 1.2;
   opacity: 0;
   visibility: hidden;
   pointer-events: none;
-  transform: translateY(14px) scale(0.86);
+  transform: translateY(0.875rem) scale(0.86);
   transform-origin: center top;
   transition:
     opacity 180ms ease,
@@ -667,9 +665,9 @@ img {
 .footer-goblin {
   position: absolute;
   z-index: 3;
-  bottom: 27px;
+  bottom: 1.6875rem;
   left: 50%;
-  width: min(25%, 150px);
+  width: min(25%, 9.375rem);
   transform: translateX(-50%);
   transform-origin: bottom center;
   animation: goblin-idle 2.8s ease-in-out infinite;
@@ -689,24 +687,24 @@ img {
   position: absolute;
   z-index: 2;
   right: 4%;
-  bottom: 30px;
-  width: 62px;
-  height: 72px;
+  bottom: 1.875rem;
+  width: 3.875rem;
+  height: 4.5rem;
   display: flex;
   align-items: center;
   justify-content: center;
-  padding-top: 10px;
+  padding-top: 0.625rem;
   background: #fff;
   color: #000;
   clip-path: polygon(0 100%, 0 20%, 18% 20%, 18% 0, 82% 0, 82% 20%, 100% 20%, 100% 100%);
   font-family: var(--pixel);
-  font-size: 18px;
+  font-size: 1.125rem;
   font-weight: 900;
   transition: transform 220ms ease;
 }
 
 .tombstone:hover {
-  transform: translateY(-8px) rotate(4deg);
+  transform: translateY(-0.5rem) rotate(4deg);
 }
 
 .ground {
@@ -715,33 +713,35 @@ img {
   right: 0;
   bottom: 0;
   left: 0;
-  height: 30px;
-  border-top: 7px solid #063e0c;
+  height: 1.875rem;
+  border-top: 0.4375rem solid #063e0c;
   background:
-    repeating-conic-gradient(#06430e 0 25%, #092b0c 0 50%) 0 0 / 24px 24px;
+    repeating-conic-gradient(#06430e 0 25%, #092b0c 0 50%) 0 0 / 1.5rem 1.5rem;
 }
 
 .poster-footer {
-  min-height: 50px;
-  padding: 12px 9px 9px;
+  min-height: 3.125rem;
+  padding: 0.75rem 0.5625rem 0.5625rem;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 12px;
+  gap: 0.75rem;
   background: #f7f7f7;
   color: #000;
-  font-size: clamp(10px, 1.9vw, 15px);
+  font-size: clamp(0.625rem, 1.9vw, 0.9375rem);
   font-weight: 700;
   line-height: 1.1;
   letter-spacing: 0.015em;
 }
 
 
-/* High-resolution poster scaling: the original reference is 795 × 2048,
-   while the Figma frame is 1920 × 4944. Every section scales from one width. */
+/* ОСНОВНОЙ МАКЕТ
+   Базовые размеры заданы в rem (1rem = 16px).
+   vw используется в clamp() для плавного масштабирования текста,
+   а cqw — для пропорционального масштабирования всего постера. */
 @supports (width: 1cqw) {
   .poster-shell {
-    width: min(calc(100% - clamp(20px, 2.5vw, 48px)), 1920px);
+    width: min(calc(100% - clamp(1.25rem, 2.5vw, 3rem)), 120rem);
     min-height: 0;
     margin-inline: auto;
     container-type: inline-size;
@@ -785,8 +785,6 @@ img {
 
   .ticker {
     height: 7.3cqw;
-    border-top-width: 0.38cqw;
-    border-bottom-width: 0.5cqw;
   }
 
   .ticker-track span {
