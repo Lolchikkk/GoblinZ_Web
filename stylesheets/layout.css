@@ -793,6 +793,7 @@ img {
   .event-section {
     height: 46.29cqw;
     min-height: 0;
+    border-bottom-width: 0cqw;
   }
 
   .event-art {
