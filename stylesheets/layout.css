@@ -594,8 +594,8 @@ img {
   content: "";
   position: absolute;
   z-index: 1;
-  width: 0.25rem;
-  height: 0.25rem;
+  width: 0.3rem;
+  height: 0.3rem;
   background: #063f0b;
   pointer-events: none;
   animation: goblin-pixels-float 3.8s ease-in-out infinite alternate;
@@ -609,7 +609,12 @@ img {
     3.25rem 1rem #092b0a,
     4.75rem -0.5rem #063f0b,
     6rem 1.75rem #092b0a,
-    2.5rem 2.5rem #063f0b;
+    2.5rem 2.5rem #063f0b,
+    -1.25rem 3.5rem #092b0a,
+    4rem 4rem #063f0b,
+    7.5rem 3.25rem #092b0a,
+    9rem 0.75rem #063f0b,
+    11rem 2.5rem #092b0a;
 }
 
 .game-footer::after {
@@ -621,7 +626,12 @@ img {
     -3.25rem 0.75rem #092b0a,
     -4.75rem -0.75rem #063f0b,
     -6rem 1.5rem #092b0a,
-    -2.5rem 2.5rem #063f0b;
+    -2.5rem 2.5rem #063f0b,
+    1.25rem 3.75rem #092b0a,
+    -4rem 4.25rem #063f0b,
+    -7.5rem 3rem #092b0a,
+    -9rem 0.5rem #063f0b,
+    -11rem 2.75rem #092b0a;
   animation-delay: -1.9s;
 }
 
@@ -977,8 +987,8 @@ img {
 
   .game-footer::before,
   .game-footer::after {
-    width: 0.5cqw;
-    height: 0.5cqw;
+    width: 0.6cqw;
+    height: 0.6cqw;
   }
 
   .game-footer::before {
@@ -987,7 +997,12 @@ img {
       6.5cqw 2cqw #092b0a,
       9.5cqw -1cqw #063f0b,
       12cqw 3.5cqw #092b0a,
-      5cqw 5cqw #063f0b;
+      5cqw 5cqw #063f0b,
+      -2.5cqw 7cqw #092b0a,
+      8cqw 8cqw #063f0b,
+      15cqw 6.5cqw #092b0a,
+      18cqw 1.5cqw #063f0b,
+      22cqw 5cqw #092b0a;
   }
 
   .game-footer::after {
@@ -996,7 +1011,12 @@ img {
       -6.5cqw 1.5cqw #092b0a,
       -9.5cqw -1.5cqw #063f0b,
       -12cqw 3cqw #092b0a,
-      -5cqw 5cqw #063f0b;
+      -5cqw 5cqw #063f0b,
+      2.5cqw 7.5cqw #092b0a,
+      -8cqw 8.5cqw #063f0b,
+      -15cqw 6cqw #092b0a,
+      -18cqw 1cqw #063f0b,
+      -22cqw 5.5cqw #092b0a;
   }
 
   .hud {
