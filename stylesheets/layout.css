@@ -696,10 +696,10 @@ img {
   font-size: clamp(0.8125rem, 2.3vw, 1.1875rem);
   font-weight: 700;
   line-height: 1.2;
-  opacity: 1;
-  visibility: visible;
+  opacity: 0;
+  visibility: hidden;
   pointer-events: none;
-  transform: none;
+  transform: translateY(0.875rem) scale(0.86);
   transform-origin: center top;
   transition:
     opacity 180ms ease,
@@ -1092,7 +1092,7 @@ img {
   }
 
   .poster-footer {
-    height: 5.93cqw;
+    height: 4.91cqw;
     min-height: 0;
     padding: 0.75cqw 1.13cqw 0.56cqw;
     gap: 1.51cqw;
