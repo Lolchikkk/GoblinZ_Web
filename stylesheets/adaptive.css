@@ -376,3 +376,12 @@
   }
   .ground { height: 6cqw; }
 }
+
+@media (min-width: 38.8125rem) {
+  .hud { left: 7.1%; right: 4.5%; }
+  .speech-box { width: 87.76%; }
+}
+@media (max-width: 38.75rem) {
+  .hud { left: 7.1%; right: 4.5%; }
+  .speech-box { width: 87.76%; }
+}
