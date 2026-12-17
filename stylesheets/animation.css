@@ -114,6 +114,11 @@
   97% { opacity: 0.94; }
 }
 
+@keyframes goblin-pixels-float {
+  from { transform: translateY(-0.35rem); }
+  to { transform: translateY(0.55rem); }
+}
+
 @keyframes goblin-idle {
   0%, 100% { transform: translateX(-50%) translateY(0); }
   50% { transform: translateX(-50%) translateY(-0.3125rem); }
