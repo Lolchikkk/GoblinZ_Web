@@ -485,11 +485,14 @@ img {
 
 .bat-flight-reverse {
   top: 38%;
+  right: -6.333333rem;
+  left: auto;
+  z-index: 1;
   transform: translateY(-50%) scaleX(-1);
   animation:
     bat-frames 820ms steps(6, end) infinite,
     bat-fly-reverse 12s linear infinite;
-  animation-delay: -410ms, -5.5s;
+  animation-delay: -410ms, -2.8s;
 }
 
 .drinks-section {
@@ -942,6 +945,11 @@ img {
     width: 12.7467cqw;
     height: 10.06cqw;
     background-size: 76.48cqw 10.06cqw;
+  }
+
+  .bat-flight-reverse {
+    right: -12.7467cqw;
+    left: auto;
   }
 
   .drinks-section {
