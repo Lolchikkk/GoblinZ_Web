@@ -1088,6 +1088,7 @@ img {
   .ground {
     height: 3.8cqw;
     border-top-width: 0;
+    background-size: 3.02cqw 3.02cqw;
   }
 
   .poster-footer {
