@@ -219,7 +219,6 @@ img {
   margin-bottom: 0.75rem;
   min-height: 22.5rem;
   background: #000;
-  border-bottom: 0.5rem solid #201b93;
 }
 
 .event-art {
@@ -794,7 +793,6 @@ img {
   .event-section {
     height: 46.29cqw;
     min-height: 0;
-    border-bottom-width: 1cqw;
   }
 
   .event-art {
