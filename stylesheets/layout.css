@@ -470,12 +470,12 @@ img {
 .bat-flight {
   position: absolute;
   top: 50%;
-  left: -9.5rem;
-  width: 9.5rem;
-  height: 7.5rem;
+  left: -6.333333rem;
+  width: 6.333333rem;
+  height: 5rem;
   background-image: url("../images/bat-sprite-x8.png");
   background-repeat: no-repeat;
-  background-size: 57rem 7.5rem;
+  background-size: 38rem 5rem;
   image-rendering: pixelated;
   transform: translateY(-50%);
   animation:
@@ -886,10 +886,10 @@ img {
   }
 
   .bat-flight {
-    left: -19.12cqw;
-    width: 19.12cqw;
-    height: 15.09cqw;
-    background-size: 114.72cqw 15.09cqw;
+    left: -12.7467cqw;
+    width: 12.7467cqw;
+    height: 10.06cqw;
+    background-size: 76.48cqw 10.06cqw;
   }
 
   .drinks-section {
