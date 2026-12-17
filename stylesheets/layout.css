@@ -573,7 +573,7 @@ img {
 
 .ambient-strip {
   position: relative;
-  height: 3.625rem;
+  height: 3.875rem;
   overflow: hidden;
   background: #211c98;
 }
@@ -596,7 +596,7 @@ img {
 
 .game-footer {
   position: relative;
-  height: 19.6875rem;
+  height: 21rem;
   overflow: hidden;
   background: #000;
 }
@@ -696,10 +696,10 @@ img {
   font-size: clamp(0.8125rem, 2.3vw, 1.1875rem);
   font-weight: 700;
   line-height: 1.2;
-  opacity: 0;
-  visibility: hidden;
+  opacity: 1;
+  visibility: visible;
   pointer-events: none;
-  transform: translateY(0.875rem) scale(0.86);
+  transform: none;
   transform-origin: center top;
   transition:
     opacity 180ms ease,
@@ -767,13 +767,13 @@ img {
   right: 0;
   bottom: 0;
   left: 0;
-  height: 6rem;
+  height: 3.25rem;
   border-top: 0;
   background:
-    repeating-conic-gradient(#06430e 0 25%, #092b0c 0 50%) 0 0 / 1.5rem 1.5rem;
+    repeating-conic-gradient(#06430e 0 25%, #092b0c 0 50%) 0 0 / 0.8125rem 0.8125rem;
 }
 
-.poster-footer {
+ .poster-footer {
   min-height: 3.125rem;
   padding: 0.75rem 0.5625rem 0.5625rem;
   display: flex;
@@ -990,7 +990,7 @@ img {
   }
 
   .ambient-strip {
-    height: 6.29cqw;
+    height: 7.8cqw;
   }
 
   .ambient-strip span {
@@ -999,7 +999,7 @@ img {
   }
 
   .game-footer {
-    height: 38.99cqw;
+    height: 41.85cqw;
   }
 
   .game-footer::before,
@@ -1069,12 +1069,12 @@ img {
   }
 
   .footer-goblin {
-    bottom: 3.4cqw;
+    bottom: 5.2cqw;
     width: 18.87cqw;
   }
 
   .tombstone {
-    bottom: 3.77cqw;
+    bottom: 5.2cqw;
     width: 7.8cqw;
     height: 9.05cqw;
     padding-top: 1.26cqw;
@@ -1086,13 +1086,13 @@ img {
   }
 
   .ground {
-    height: 12.08cqw;
+    height: 5.2cqw;
     border-top-width: 0;
-    background-size: 3.02cqw 3.02cqw;
+    background-size: 1.3cqw 1.3cqw;
   }
 
   .poster-footer {
-    height: 4.91cqw;
+    height: 5.93cqw;
     min-height: 0;
     padding: 0.75cqw 1.13cqw 0.56cqw;
     gap: 1.51cqw;
