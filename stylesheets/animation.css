@@ -82,12 +82,12 @@
 /* The sheet is 57rem wide: six exact frames, each 9.5rem wide. */
 @keyframes bat-frames {
   from { background-position: 0 0; }
-  to { background-position: -57rem 0; }
+  to { background-position: -38rem 0; }
 }
 
 @keyframes bat-fly {
-  from { left: -9.5rem; }
-  to { left: calc(100% + 9.5rem); }
+  from { left: -6.333333rem; }
+  to { left: calc(100% + 6.333333rem); }
 }
 
 /* Two-second cycle: colon stays visible for 1s and hidden for 1s. */
@@ -170,12 +170,12 @@
 @supports (width: 1cqw) {
   @keyframes bat-frames {
     from { background-position: 0 0; }
-    to { background-position: -114.72cqw 0; }
+    to { background-position: -76.48cqw 0; }
   }
 
   @keyframes bat-fly {
-    from { left: -19.12cqw; }
-    to { left: calc(100% + 19.12cqw); }
+    from { left: -12.7467cqw; }
+    to { left: calc(100% + 12.7467cqw); }
   }
 }
 
