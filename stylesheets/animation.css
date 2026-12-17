@@ -91,8 +91,8 @@
 }
 
 @keyframes bat-fly-reverse {
-  from { left: calc(100% + 6.333333rem); }
-  to { left: -6.333333rem; }
+  from { right: -6.333333rem; }
+  to { right: calc(100% + 6.333333rem); }
 }
 
 /* Two-second cycle: colon stays visible for 1s and hidden for 1s. */
@@ -189,8 +189,8 @@
   }
 
   @keyframes bat-fly-reverse {
-    from { left: calc(100% + 12.7467cqw); }
-    to { left: -12.7467cqw; }
+    from { right: -12.7467cqw; }
+    to { right: calc(100% + 12.7467cqw); }
   }
 }
 
