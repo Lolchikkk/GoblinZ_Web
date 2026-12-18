@@ -98,7 +98,7 @@
   .drinks-section h2 {
     margin: 0 -3.3203cqw 3.46cqw;
     padding: 1.38cqw 1cqw 1.13cqw;
-    font-size: 10cqw;
+    font-size: 6cqw;
   }
   .drinks-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
