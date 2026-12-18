@@ -788,11 +788,6 @@ img {
   letter-spacing: 0.015em;
 }
 
-
-/* ОСНОВНОЙ МАКЕТ
-   Базовые размеры заданы в rem (1rem = 16px).
-   vw используется в clamp() для плавного масштабирования текста,
-   а cqw — для пропорционального масштабирования всего постера. */
 @supports (width: 1cqw) {
   .poster-shell {
     width: min(calc(100% - clamp(1.25rem, 2.5vw, 3rem)), 120rem);
@@ -1151,7 +1146,6 @@ img {
   }
 }
 
-/* GoblinZ custom cursor: pixel-art hand supplied by the user. */
 html,
 body,
 body * {
