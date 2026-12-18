@@ -1,6 +1,3 @@
-/* Размеры артбордов: ноутбук 1920, планшет 768, телефон 360.
-   cqw масштабирует композицию; rem сохраняет читаемость мелкого текста. */
-
 @media (min-width: 56.0625rem) {
   .poster-shell { width: min(100%, 120rem); margin-inline: auto; }
   .hero { height: 56.40625cqw; }
@@ -43,7 +40,6 @@
   .poster-footer { height: 5.625cqw; min-height: 0; }
 }
 
-/* Планшетный артборд 768 × 2138 */
 @media (min-width: 38.8125rem) and (max-width: 56rem) {
   .poster-shell { width: min(100%, 48rem); margin-inline: auto; }
   .hero { height: 51.4165cqw; }
@@ -148,7 +144,6 @@
   }
 }
 
-/* Телефонный артборд 360 × 2912 */
 @media (max-width: 38.75rem) {
   .poster-shell { width: 100%; }
 
