@@ -250,13 +250,13 @@
 
   .drinks-section { height: 256.3889cqw; padding: 0 4.4444cqw; }
   .drinks-section h2 {
-    height: 26.5cqw;
+    height: 24cqw;
     display: flex;
     align-items: center;
     justify-content: center;
     margin: 0 -4.4444cqw 5.4167cqw;
     padding: 1cqw;
-    font-size: 12.6cqw;
+    font-size: 10cqw;
     line-height: 1;
     white-space: normal;
   }
