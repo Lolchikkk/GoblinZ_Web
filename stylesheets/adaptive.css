@@ -100,16 +100,22 @@
     column-gap: 1.8889cqw;
     row-gap: 1.9531cqw;
   }
-  .drink-card { padding: 2.14cqw 1.13cqw 1.26cqw; }
+  .drink-card { padding: 1.8cqw 1.13cqw 1.2cqw; }
   .drink-card:nth-child(-n + 2) { min-height: 29.4271cqw; }
   .drink-card:nth-child(n + 3) { min-height: 26.8229cqw; }
   .drink-card img {
     width: 8.05cqw;
     height: 9.5cqw;
-    margin-bottom: 3.5cqw;
+    margin-bottom: 1.5cqw;
   }
-  .drink-card h3 { font-size: max(1rem, 2.1cqw); }
-  .drink-card p { font-size: max(0.8125rem, 1.8cqw); line-height: 1.2; }
+  .drink-card h3 {
+    min-height: 0;
+    margin-bottom: 1.25cqw;
+    font-size: max(1.125rem, 2.5cqw);
+    line-height: 1.1;
+    white-space: normal;
+  }
+  .drink-card p { font-size: max(1rem, 2.2cqw); line-height: 1.15; }
 
   .ambient-strip { height: 4.9479cqw; }
   .game-footer { height: 45.15625cqw; }
@@ -252,7 +258,7 @@
   .drink-card {
     height: 57.5cqw;
     min-height: 0;
-    padding: 4cqw 5cqw;
+    padding: 3cqw 4.5cqw;
     border-width: 0.7cqw;
   }
   .drink-card:first-child { height: 58.4722cqw; }
@@ -260,17 +266,17 @@
   .drink-card img {
     width: 20cqw;
     height: 21cqw;
-    margin-bottom: 3.7cqw;
+    margin-bottom: 2cqw;
   }
   .drink-card h3 {
     min-height: 0;
-    margin-bottom: 7.5cqw;
-    font-size: max(0.875rem, 4.2cqw);
+    margin-bottom: 2.7cqw;
+    font-size: clamp(1rem, 5.2cqw, 1.2rem);
     line-height: 1.1;
     white-space: normal;
   }
   .drink-card p {
-    font-size: max(0.8125rem, 3.6cqw);
+    font-size: clamp(0.9375rem, 4.5cqw, 1rem);
     line-height: 1.2;
   }
 
