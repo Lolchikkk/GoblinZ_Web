@@ -1,13 +1,8 @@
-/* Точные пропорции макетов ноутбука (1920), планшета (768) и телефона (360).
-   cqw считается от ширины постера, поэтому сохраняет геометрию каждого макета. */
+/* Размеры артбордов: ноутбук 1920, планшет 768, телефон 360.
+   cqw масштабирует композицию; rem сохраняет читаемость мелкого текста. */
 
-/* Ноутбук: 1920 × 4944 */
 @media (min-width: 56.0625rem) {
-  .poster-shell {
-    width: min(100%, 120rem);
-    margin-inline: auto;
-  }
-
+  .poster-shell { width: min(100%, 120rem); margin-inline: auto; }
   .hero { height: 56.40625cqw; }
   .ticker { height: 7.8125cqw; margin: 0; }
   .event-section {
@@ -15,114 +10,140 @@
     min-height: 0;
     margin: 1.25cqw 0 1.3021cqw;
   }
-  .event-art,
-  .event-card { height: 100%; min-height: 0; }
-  .masks-section {
-    height: 40.3125cqw;
-    min-height: 0;
-  }
+  .event-art, .event-card { height: 100%; min-height: 0; }
+  .pumpkin { width: 22.37cqw; transform: translate(-50%, -48%); }
+  .masks-section { height: 40.3125cqw; min-height: 0; }
   .bat-divider {
     height: 8.6979cqw;
     border-top-width: 0.88cqw;
     border-bottom-width: 0.75cqw;
   }
-  .drinks-section {
-    height: 39.4792cqw;
-    padding-bottom: 0;
-  }
+  .drinks-section { height: 39.4792cqw; padding-bottom: 0; }
   .ambient-strip { height: 7.7083cqw; }
   .game-footer { height: 42.03125cqw; }
+  .footer-goblin { bottom: 5.16cqw; width: 18.87cqw; }
   .ground { height: 6.15cqw; }
-  .poster-footer {
-    height: 5.625cqw;
-    min-height: 0;
-  }
+  .poster-footer { height: 5.625cqw; min-height: 0; }
 }
 
-/* Планшет: 768 × 2138 */
+/* Планшетный артборд 768 × 2138 */
 @media (min-width: 38.8125rem) and (max-width: 56rem) {
-  .poster-shell {
-    width: min(100%, 48rem);
-    margin-inline: auto;
-  }
-
+  .poster-shell { width: min(100%, 48rem); margin-inline: auto; }
   .hero { height: 51.4165cqw; }
   .ticker { height: 6.7708cqw; margin: 0; }
+
   .event-section {
     display: grid;
+    width: 93.75cqw;
     grid-template-columns: 0.9032fr 1fr;
-    gap: 4.6875cqw;
+    gap: 1.5625cqw;
     height: 42.96875cqw;
     min-height: 0;
-    margin: 1.823cqw 0 1.867cqw;
+    margin: 1.823cqw auto 1.867cqw;
   }
-  .event-art,
-  .event-card { height: 100%; min-height: 0; }
+  .event-art, .event-card { height: 100%; min-height: 0; }
   .event-art { width: 100%; }
   .event-card { padding: 2.4cqw 2.2cqw; }
+  .pumpkin { width: 25.91cqw; transform: translate(-50%, -48%); }
+
+  .event-card .eyebrow, .meta-label { font-size: max(0.75rem, 1.8cqw); }
+  .event-card h1 { font-size: 4.6cqw; }
+  .event-meta strong { font-size: 5.2cqw; }
+  .event-copy { font-size: max(0.8125rem, 1.8cqw); line-height: 1.25; }
+
   .masks-section {
     height: 35.8073cqw;
     min-height: 0;
     padding: 2.25cqw 3.25cqw;
   }
-  .masks-section h2 {
-    margin-bottom: 2.5cqw;
-    font-size: 4.1cqw;
-  }
+  .masks-section h2 { margin-bottom: 2.5cqw; font-size: 4.1cqw; }
   .masks-grid { gap: 2.77cqw; }
-  .mask-visual {
-    width: 20cqw;
-    height: 17.86cqw;
-    margin-bottom: 0.75cqw;
-  }
-  .mask-option p { font-size: 2.26cqw; }
+  .mask-visual { width: 20cqw; height: 17.86cqw; margin-bottom: 0.75cqw; }
+  .mask-option p { font-size: max(0.75rem, 2.4cqw); }
+
   .bat-divider {
-    height: 5.2734cqw;
+    height: 7.14cqw;
+    margin-bottom: 0;
     border-top-width: 0.65cqw;
     border-bottom-width: 0.5cqw;
   }
-  .drinks-section {
-    height: 71.6146cqw;
-    padding: 0 3.3cqw;
+  .bat-flight {
+    left: -18cqw;
+    width: 18cqw;
+    height: 13.5cqw;
+    background-size: 108cqw 13.5cqw;
   }
+  .bat-flight-reverse { right: -18cqw; left: auto; }
+
+  .drinks-section { height: 71.6146cqw; padding: 0 3.3203cqw; }
   .drinks-section h2 {
-    margin: 0 -3.3cqw 2.54cqw;
+    margin: 0 -3.3203cqw 3.46cqw;
     padding: 1.38cqw 1cqw 1.13cqw;
     font-size: 4.91cqw;
   }
   .drinks-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 2cqw;
+    column-gap: 1.8889cqw;
+    row-gap: 1.9531cqw;
   }
-  .drink-card {
-    min-height: 27.17cqw;
-    padding: 2.14cqw 1.13cqw 1.26cqw;
-  }
+  .drink-card { padding: 2.14cqw 1.13cqw 1.26cqw; }
+  .drink-card:nth-child(-n + 2) { min-height: 29.4271cqw; }
+  .drink-card:nth-child(n + 3) { min-height: 26.8229cqw; }
   .drink-card img {
     width: 8.05cqw;
-    height: 8.3cqw;
-    margin-bottom: 1.38cqw;
+    height: 9.5cqw;
+    margin-bottom: 3.5cqw;
   }
-  .drink-card h3 { font-size: 1.89cqw; }
-  .drink-card p { font-size: 1.51cqw; }
+  .drink-card h3 { font-size: max(1rem, 2.1cqw); }
+  .drink-card p { font-size: max(0.8125rem, 1.8cqw); line-height: 1.2; }
+
   .ambient-strip { height: 4.9479cqw; }
   .game-footer { height: 45.15625cqw; }
+  .hud { top: 4.5cqw; right: 4.5cqw; left: 7.1%; }
+  .health { gap: 2.3cqw; }
+  .health img:first-child { width: 9.1cqw; height: 7.5cqw; }
+  .health .health-bar { width: 24.2cqw; height: 5.8cqw; }
+  .level { font-size: 4.1cqw; }
+  .speech-box {
+    z-index: 4;
+    top: 16.4cqw;
+    left: 7.1%;
+    width: 87.76%;
+    min-height: 16.7cqw;
+    padding: 2.2cqw 3.2cqw;
+    border-width: 0.5cqw;
+    font-size: max(1rem, 3.3cqw);
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+  }
+  .footer-goblin { bottom: 0; width: 18.87cqw; }
+  .tombstone {
+    right: 6.5%;
+    bottom: 6cqw;
+    width: 13.8cqw;
+    height: 15.6cqw;
+    font-size: 3.3cqw;
+  }
   .ground { height: 6cqw; }
   .poster-footer {
     height: 5.46875cqw;
     min-height: 0;
+    margin-top: 3.3854cqw;
   }
 }
 
-/* Телефон: 360 × 2912 */
+/* Телефонный артборд 360 × 2912 */
 @media (max-width: 38.75rem) {
   .poster-shell { width: 100%; }
 
   .hero { height: 81.0894cqw; }
-  .ticker {
-    height: 12.2222cqw;
-    margin: 0;
+  .gift-stage { top: 39%; width: 30cqw; }
+  .gift-stage:hover .gift-lid,
+  .gift-stage:focus-visible .gift-lid {
+    transform: translate(5cqw, -12cqw) rotate(18deg);
   }
+  .ticker { height: 12.2222cqw; margin: 0; }
   .ticker-track span { font-size: 7cqw; }
 
   .event-section {
@@ -139,6 +160,7 @@
     min-height: 0;
     margin-inline: auto;
   }
+  .pumpkin { width: 47.7cqw; transform: translate(-50%, -48%); }
   .event-card {
     flex: none;
     width: calc(100% - 8.8889cqw);
@@ -148,44 +170,68 @@
     padding: 6cqw;
     border: 0;
   }
+  .event-card .eyebrow, .meta-label {
+    font-size: max(0.75rem, 3.6cqw);
+  }
+  .event-card h1 {
+    margin-bottom: 3.5cqw;
+    font-size: 6.5cqw;
+    line-height: 1.08;
+  }
+  .event-meta strong { font-size: 7cqw; }
+  .event-dash { margin: 2cqw 0 1.5cqw; }
+  .event-copy {
+    margin-bottom: 2cqw;
+    font-size: max(0.875rem, 3.8cqw);
+    line-height: 1.2;
+  }
+  .barcode { height: 5cqw; margin-top: 2cqw; }
 
   .masks-section {
     height: 155.5556cqw;
     min-height: 0;
     padding: 5cqw 4cqw;
   }
-  .masks-section h2 {
-    margin-bottom: 4cqw;
-    font-size: 6.2cqw;
-  }
+  .masks-section h2 { margin-bottom: 11.5cqw; font-size: 6.2cqw; }
   .masks-grid {
     grid-template-columns: minmax(0, 1fr);
-    gap: 2cqw;
+    gap: 13.4cqw;
   }
   .mask-option {
     display: flex;
+    flex-direction: column;
     min-height: 0;
     align-items: center;
     justify-content: center;
   }
   .mask-visual {
-    width: 37cqw;
-    height: 37cqw;
+    width: 34cqw;
+    height: 23.4cqw;
     margin: 0 auto;
   }
-  .mask-option p { display: none; }
+  .mask-option p {
+    display: block;
+    margin-top: 4cqw;
+    font-size: max(0.75rem, 3.4cqw);
+    line-height: 1.1;
+    white-space: nowrap;
+  }
 
   .bat-divider {
-    height: 11.3333cqw;
-    margin: 0 0 3.8889cqw;
+    height: 14cqw;
+    margin: 0 0 1.2222cqw;
     border-top-width: 1cqw;
     border-bottom-width: 0.8cqw;
   }
-
-  .drinks-section {
-    height: 256.3889cqw;
-    padding: 0 4.4444cqw;
+  .bat-flight {
+    left: -18cqw;
+    width: 18cqw;
+    height: 13.5cqw;
+    background-size: 108cqw 13.5cqw;
   }
+  .bat-flight-reverse { right: -18cqw; left: auto; }
+
+  .drinks-section { height: 256.3889cqw; padding: 0 4.4444cqw; }
   .drinks-section h2 {
     height: 15cqw;
     display: flex;
@@ -205,183 +251,69 @@
     padding: 4cqw 5cqw;
     border-width: 0.7cqw;
   }
+  .drink-card:first-child { height: 58.4722cqw; }
+  .drink-card:nth-child(n + 2) { height: 53.1944cqw; }
   .drink-card img {
-    width: 18cqw;
-    height: 18cqw;
-    margin-bottom: 2cqw;
+    width: 20cqw;
+    height: 21cqw;
+    margin-bottom: 3.7cqw;
   }
   .drink-card h3 {
     min-height: 0;
-    margin-bottom: 2cqw;
-    font-size: max(0.75rem, 3.5cqw);
+    margin-bottom: 7.5cqw;
+    font-size: max(0.875rem, 4.2cqw);
+    line-height: 1.1;
     white-space: normal;
   }
-  .drink-card p { font-size: max(0.625rem, 2.5cqw); }
+  .drink-card p {
+    font-size: max(0.8125rem, 3.6cqw);
+    line-height: 1.2;
+  }
 
   .ambient-strip { height: 10.5556cqw; }
-  .game-footer {
-    height: 93cqw;
-    margin: 0;
-  }
-  .hud {
-    top: 5cqw;
-    right: 5cqw;
-    left: 5cqw;
-  }
+  .game-footer { height: 93cqw; margin: 0; }
+  .hud { top: 4.5cqw; right: 4.5cqw; left: 7.1%; }
+  .health { gap: 2.3cqw; }
+  .health img:first-child { width: 9.1cqw; height: 7.5cqw; }
+  .health .health-bar { width: 24.2cqw; height: 5.8cqw; }
+  .level { font-size: 4.1cqw; }
   .speech-box {
-    top: 16cqw;
-    left: 4%;
-    width: 92%;
-    min-height: 17cqw;
-    padding: 2.5cqw 3cqw;
-    font-size: 3.3cqw;
+    z-index: 4;
+    top: 16.4cqw;
+    left: 7.1%;
+    width: 87.76%;
+    min-height: 16.7cqw;
+    padding: 2.2cqw 3.2cqw;
+    border-width: 0.5cqw;
+    font-size: max(0.875rem, 3.3cqw);
     opacity: 1;
     visibility: visible;
     transform: none;
   }
-  .footer-goblin { bottom: 9cqw; width: 38cqw; }
+  .footer-goblin { bottom: 0; width: 38cqw; }
   .tombstone {
-    right: 6%;
-    bottom: 9cqw;
-    width: 13cqw;
-    height: 16cqw;
-    font-size: 3.5cqw;
+    right: 6.5%;
+    bottom: 6cqw;
+    width: 13.8cqw;
+    height: 15.6cqw;
+    font-size: 3.3cqw;
   }
-  .ground {
-    height: 6cqw;
-    background-size: 4cqw 4cqw;
-  }
+  .ground { height: 6cqw; background-size: 4cqw 4cqw; }
   .poster-footer {
     height: 10.8333cqw;
     min-height: 0;
     margin-top: 7.2222cqw;
     padding: 2.5cqw 2cqw;
     gap: 2cqw;
-    font-size: max(0.5rem, 2.7cqw);
+    font-size: max(0.625rem, 2.7cqw);
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  *,
-  *::before,
-  *::after {
+  *, *::before, *::after {
     scroll-behavior: auto !important;
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
   }
-}
-/* Тонкая подгонка рамок и межблочных расстояний по артбордам. */
-@media (min-width: 38.8125rem) and (max-width: 56rem) {
-  .event-section {
-    width: 93.75cqw;
-    grid-template-columns: 0.9032fr 1fr;
-    gap: 1.5625cqw;
-    margin-inline: auto;
-  }
-  .bat-divider { margin-bottom: 1.823cqw; }
-  .drinks-section h2 { margin-bottom: 3.46cqw; }
-  .drink-card:nth-child(-n + 2) { min-height: 29.4271cqw; }
-  .drink-card:nth-child(n + 3) { min-height: 26.8229cqw; }
-  .poster-footer { margin-top: 3.3854cqw; }
-}
-
-@media (max-width: 38.75rem) {
-  .drink-card:first-child { height: 58.4722cqw; }
-  .drink-card:nth-child(n + 2) { height: 53.1944cqw; }
-}
-
-/* Нижний игровой экран: постоянно открытое сообщение, крупный HUD и персонаж. */
-@media (min-width: 38.8125rem) {
-  .hud {
-    top: 4.5cqw;
-    right: 4.5cqw;
-    left: 4.5cqw;
-  }
-  .health { gap: 2.3cqw; }
-  .health img:first-child {
-    width: 9.1cqw;
-    height: 7.5cqw;
-  }
-  .health .health-bar {
-    width: 24.2cqw;
-    height: 5.8cqw;
-  }
-  .level { font-size: 4.1cqw; }
-  .speech-box {
-    z-index: 4;
-    top: 16.4cqw;
-    left: 7.1%;
-    width: 85.8%;
-    min-height: 16.7cqw;
-    padding: 2.2cqw 3.2cqw;
-    border-width: 0.5cqw;
-    font-size: 3.3cqw;
-    opacity: 1;
-    visibility: visible;
-    transform: none;
-  }
-  .footer-goblin {
-    bottom: 0;
-    width: 36.5cqw;
-  }
-  .tombstone {
-    right: 6.5%;
-    bottom: 6cqw;
-    width: 13.8cqw;
-    height: 15.6cqw;
-    font-size: 3.3cqw;
-  }
-}
-
-@media (max-width: 38.75rem) {
-  .hud {
-    top: 4.5cqw;
-    right: 4.5cqw;
-    left: 4.5cqw;
-  }
-  .health { gap: 2.3cqw; }
-  .health img:first-child {
-    width: 9.1cqw;
-    height: 7.5cqw;
-  }
-  .health .health-bar {
-    width: 24.2cqw;
-    height: 5.8cqw;
-  }
-  .level { font-size: 4.1cqw; }
-  .speech-box {
-    z-index: 4;
-    top: 16.4cqw;
-    left: 7.1%;
-    width: 85.8%;
-    min-height: 16.7cqw;
-    padding: 2.2cqw 3.2cqw;
-    border-width: 0.5cqw;
-    font-size: 3.3cqw;
-    opacity: 1;
-    visibility: visible;
-    transform: none;
-  }
-  .footer-goblin {
-    bottom: 0;
-    width: 38cqw;
-  }
-  .tombstone {
-    right: 6.5%;
-    bottom: 6cqw;
-    width: 13.8cqw;
-    height: 15.6cqw;
-    font-size: 3.3cqw;
-  }
-  .ground { height: 6cqw; }
-}
-
-@media (min-width: 38.8125rem) {
-  .hud { left: 7.1%; right: 4.5%; }
-  .speech-box { width: 87.76%; }
-}
-@media (max-width: 38.75rem) {
-  .hud { left: 7.1%; right: 4.5%; }
-  .speech-box { width: 87.76%; }
 }
