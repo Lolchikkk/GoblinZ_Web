@@ -21,7 +21,21 @@
   .drinks-section { height: 39.4792cqw; padding-bottom: 0; }
   .ambient-strip { height: 7.7083cqw; }
   .game-footer { height: 42.03125cqw; }
+  .hud { top: 2.01cqw; right: 2.26cqw; left: 2.01cqw; }
+  .health { gap: 1cqw; }
+  .health img:first-child { width: 4.4cqw; height: 3.77cqw; }
+  .health .health-bar { width: 11.32cqw; height: 2.77cqw; }
+  .level { font-size: 2.01cqw; }
+  .speech-box {
+    top: 2.89cqw; left: 27%; width: 44%; min-height: 8.55cqw;
+    padding: 1.26cqw 1.76cqw; border-width: 0.38cqw;
+    font-size: 2.39cqw; opacity: 1; visibility: visible; transform: none;
+  }
   .footer-goblin { bottom: 5.16cqw; width: 18.87cqw; }
+  .tombstone {
+    bottom: 3.77cqw; width: 7.8cqw; height: 9.05cqw;
+    padding-top: 1.26cqw; font-size: 2.26cqw;
+  }
   .ground { height: 6.15cqw; }
   .poster-footer { height: 5.625cqw; min-height: 0; }
 }
@@ -99,31 +113,21 @@
 
   .ambient-strip { height: 4.9479cqw; }
   .game-footer { height: 45.15625cqw; }
-  .hud { top: 4.5cqw; right: 4.5cqw; left: 7.1%; }
-  .health { gap: 2.3cqw; }
-  .health img:first-child { width: 9.1cqw; height: 7.5cqw; }
-  .health .health-bar { width: 24.2cqw; height: 5.8cqw; }
-  .level { font-size: 4.1cqw; }
+  .hud { top: 2.01cqw; right: 2.26cqw; left: 2.01cqw; }
+  .health { gap: 1cqw; }
+  .health img:first-child { width: 4.4cqw; height: 3.77cqw; }
+  .health .health-bar { width: 11.32cqw; height: 2.77cqw; }
+  .level { font-size: 2.01cqw; }
   .speech-box {
-    z-index: 4;
-    top: 16.4cqw;
-    left: 7.1%;
-    width: 87.76%;
-    min-height: 16.7cqw;
-    padding: 2.2cqw 3.2cqw;
-    border-width: 0.5cqw;
-    font-size: max(1rem, 3.3cqw);
-    opacity: 1;
-    visibility: visible;
-    transform: none;
+    top: 2.89cqw; left: 27%; width: 44%; min-height: 8.55cqw;
+    padding: 1.26cqw 1.76cqw; border-width: 0.38cqw;
+    font-size: 2.39cqw; opacity: 1; visibility: visible; transform: none;
   }
   .footer-goblin { bottom: 0; width: 18.87cqw; }
   .tombstone {
-    right: 6.5%;
-    bottom: 6cqw;
-    width: 13.8cqw;
-    height: 15.6cqw;
-    font-size: 3.3cqw;
+    right: 4%; bottom: 3.77cqw;
+    width: 7.8cqw; height: 9.05cqw;
+    padding-top: 1.26cqw; font-size: 2.26cqw;
   }
   .ground { height: 6cqw; }
   .poster-footer {
