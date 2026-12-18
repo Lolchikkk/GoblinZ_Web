@@ -21,6 +21,7 @@
     border-bottom-width: 0.75cqw;
   }
   .drinks-section { height: 39.4792cqw; padding-bottom: 0; }
+  .drinks-section h2 { font-size: 4.5cqw; }
   .ambient-strip { height: 7.7083cqw; }
   .game-footer { height: 42.03125cqw; }
   .hud { top: 2.01cqw; right: 2.26cqw; left: 2.01cqw; }
@@ -97,7 +98,7 @@
   .drinks-section h2 {
     margin: 0 -3.3203cqw 3.46cqw;
     padding: 1.38cqw 1cqw 1.13cqw;
-    font-size: 4.91cqw;
+    font-size: 10cqw;
   }
   .drinks-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -256,7 +257,7 @@
     justify-content: center;
     margin: 0 -4.4444cqw 5.4167cqw;
     padding: 1cqw;
-    font-size: 10cqw;
+    font-size: 9cqw;
     line-height: 1;
     white-space: normal;
   }
