@@ -148,7 +148,7 @@
   .poster-shell { width: 100%; }
 
   .hero { height: 81.0894cqw; }
-  .gift-stage { top: 39%; width: 30cqw; }
+  .gift-stage { top: 39%; width: 32cqw; }
   .gift-stage:hover .gift-lid,
   .gift-stage:focus-visible .gift-lid {
     transform: translate(5cqw, -12cqw) rotate(18deg);
