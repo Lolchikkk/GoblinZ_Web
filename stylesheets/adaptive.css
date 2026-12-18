@@ -144,7 +144,7 @@
   .poster-footer {
     height: 5.46875cqw;
     min-height: 0;
-    margin-top: 1.5cqw;
+    margin-top: 0;
   }
 }
 
@@ -319,7 +319,7 @@
   .poster-footer {
     height: 10.8333cqw;
     min-height: 0;
-    margin-top: 1.5cqw;
+    margin-top: 0;
     padding: 2.5cqw 2cqw;
     gap: 2cqw;
     font-size: max(0.625rem, 2.7cqw);
